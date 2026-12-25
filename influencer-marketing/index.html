@@ -1,0 +1,1276 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Influencer Marketing | Vetted Influencers Across Every Niche | AM Marketing</title>
+  <meta name="description" content="Influencer marketing from AM Marketing — tap into our ready pool of vetted influencers across beauty, tech, fashion, fitness, lifestyle, business and more. Ready to take your brand up, from launch to scale.">
+  <link rel="canonical" href="https://marketing.am-internationalgroup.com/influencer-marketing">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Marketing">
+  <meta property="og:title" content="Influencer Marketing | Vetted Influencers Across Every Niche">
+  <meta property="og:description" content="Tap into our ready pool of vetted influencers across beauty, tech, fashion, fitness, lifestyle, business and more — ready to take your brand up.">
+  <meta property="og:url" content="https://marketing.am-internationalgroup.com/influencer-marketing">
+  <meta property="og:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+  <meta property="og:image:alt" content="AM Marketing logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Influencer Marketing | AM Marketing">
+  <meta name="twitter:description" content="Vetted influencers across every niche — ready to take your brand up.">
+  <meta name="twitter:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/marketing-logo.webp">
+  <link rel="apple-touch-icon" href="/marketing-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ INFLUENCER MARKETING PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Narrow text-only sections */
+    .text-narrow {
+      max-width: 52rem;
+      margin: 0;
+    }
+    .text-narrow > p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.1em;
+    }
+    .text-narrow > p.lead {
+      color: var(--text);
+      font-size: clamp(1.15rem, 1.6vw, 1.3rem);
+      font-weight: 300;
+    }
+
+    /* Two-column text blocks */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 3.5rem;
+      margin-top: 2.5rem;
+    }
+    .two-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+    }
+    .two-col p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0 0 1rem;
+    }
+
+    /* Deep list */
+    .deep-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Niche cards grid */
+    .niche-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .niche-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .niche-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .niche-label {
+      display: inline-block;
+      margin-bottom: 0.8rem;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--burgundy);
+      color: var(--silver-light);
+      border-radius: 2px;
+    }
+    .niche-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      line-height: 1.15;
+      margin: 0 0 0.5rem;
+      color: var(--silver-light);
+    }
+    .niche-card > p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Step list */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Feature cards */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Stats strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Value cards */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Tier cards — nano/micro/macro/mega */
+    .tier-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .tier-card {
+      background: var(--graphite);
+      padding: 1.6rem 1.4rem;
+      transition: background-color 0.4s var(--ease);
+    }
+    .tier-card:hover { background: var(--graphite-2); }
+    .tier-name {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.1;
+      color: var(--silver-light);
+      margin-bottom: 0.35rem;
+    }
+    .tier-size {
+      display: block;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+      margin-bottom: 0.8rem;
+    }
+    .tier-card p {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Process / method blocks */
+    .method-block {
+      margin-top: 1.5rem;
+      padding: 1.6rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+    }
+    .method-block h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      line-height: 1.15;
+      margin: 0 0 0.7rem;
+      color: var(--silver-light);
+    }
+    .method-block p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0 0 0.9rem;
+    }
+    .method-block p:last-child { margin-bottom: 0; }
+    .method-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 0.9rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .method-tags li {
+      padding: 0.3rem 0.7rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .niche-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .value-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .tier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .niche-grid { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+      .tier-grid { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1646446852987-9286f631b2b8?q=80&w=687&auto=format&fit=crop"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Influencer Marketing",
+    "serviceType": "Influencer Marketing",
+    "url": "https://marketing.am-internationalgroup.com/influencer-marketing",
+    "description": "Tap into our ready pool of vetted influencers across niches — beauty, tech, fashion, fitness, lifestyle, business and more — ready to take your brand up, from launch to scale.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Marketing",
+      "url": "https://marketing.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide"
+  }
+  </script>
+</head>
+<body class="has-hero marketing-page influencer-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Marketing — home">
+        <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Marketing</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Marketing Home</a></li>
+          <li><a class="nav-link is-active" href="/influencer-marketing" aria-current="page">Influencers</a></li>
+          <li><a class="nav-link" href="/#services">All Services</a></li>
+          <li><a class="nav-link" href="/#network">Network</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1646446852987-9286f631b2b8?q=80&w=687&auto=format&fit=crop"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Marketing &middot; Influencer Marketing</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Let People</span>
+            <span class="line line-accent">Discover Your Brand.</span>
+            <span class="line">Through Voices They Trust.</span>
+          </h1>
+          <p class="hero-lead">Tap into our ready pool of vetted influencers across niches &mdash; beauty, tech, fashion, fitness, lifestyle, business and more &mdash; ready to take your brand up, from launch to scale.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Start a Campaign</a>
+            <a class="btn btn-outline" href="#why">Why Influencers</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/marketing-logo.webp" width="720" height="851" alt="AM Marketing logo">
+          </div>
+          <figcaption>Vetted &middot; Ready &middot; Global</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Beauty</span><span>Tech</span><span>Fashion</span><span>Fitness</span><span>Lifestyle</span><span>Business</span><span>Food</span><span>Travel</span><span>Gaming</span><span>Family</span><span>Finance</span><span>Education</span><span>Nano</span><span>Micro</span><span>Macro</span><span>Mega</span>
+        <span>Beauty</span><span>Tech</span><span>Fashion</span><span>Fitness</span><span>Lifestyle</span><span>Business</span><span>Food</span><span>Travel</span><span>Gaming</span><span>Family</span><span>Finance</span><span>Education</span><span>Nano</span><span>Micro</span><span>Macro</span><span>Mega</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://plus.unsplash.com/premium_photo-1685314071286-e3af0cefebcd?q=80&w=1170&auto=format&fit=crop"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="A diverse pool of creators and influencers collaborating">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Ready pool</span>
+            <span class="plate-number">1,000+</span>
+            <span class="plate-label">Vetted influencers</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Influencer Marketing</p>
+          <h2 id="about-title" class="section-title">Let people <em>discover your brand</em> &mdash; through voices they already trust.</h2>
+          <p class="lead">Influencer marketing is the practice of partnering with creators and social media personalities to promote your brand, product or service to their audience. Done right, it is one of the most powerful forms of marketing there is.</p>
+          <p>Why? Because people do not trust ads. They trust people. When a creator your audience already follows recommends a brand, that recommendation lands with the weight of a friend's advice &mdash; not the noise of a banner ad. That is what makes influencer marketing work.</p>
+          <p>We have spent years building a pool of vetted influencers across every major niche. When you work with us, you are not starting from scratch &mdash; you are tapping into a network we have already built, screened, and worked with. Ready to take your brand up, from launch to scale.</p>
+
+          <ul class="pillars" aria-label="What we deliver">
+            <li>Discovery</li>
+            <li>Vetting</li>
+            <li>Outreach</li>
+            <li>Campaigns</li>
+            <li>Reporting</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the influencer team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHY INFLUENCERS ============ -->
+    <section class="section divisions" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Why Influencer Marketing Works</p>
+          <h2 id="why-title" class="section-title">People trust people. <em>Not ads.</em></h2>
+          <p class="section-intro">Influencer marketing has become one of the highest-ROI marketing channels in the world — because it works through trust, not interruption. Here is why it is worth it for businesses of every size.</p>
+        </header>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">$32.5B</span>
+            <span class="stat-label">Global influencer marketing market size in 2025 — and growing</span>
+          </li>
+          <li>
+            <span class="stat-value">2.5x</span>
+            <span class="stat-label">Higher engagement on influencer posts compared to brand-owned social posts</span>
+          </li>
+          <li>
+            <span class="stat-value">$5.78</span>
+            <span class="stat-label">Returned for every $1 spent on influencer marketing — average ROI</span>
+          </li>
+          <li>
+            <span class="stat-value">70%</span>
+            <span class="stat-label">Of consumers trust influencer recommendations — more than paid ads</span>
+          </li>
+        </ul>
+
+        <div class="text-narrow" data-reveal style="margin-top: 2.5rem;">
+          <p class="lead">Influencer marketing works because it sidesteps the usual wall of advertising and reaches people through someone they already trust. Here is what it actually delivers for a business:</p>
+
+          <ul class="deep-list">
+            <li><strong>Trust transfers instantly</strong> &mdash; when a creator recommends your brand, the audience's trust in that creator transfers to you. No ad can buy that. That is why influencer content converts so much better than paid social.</li>
+            <li><strong>Content you can reuse everywhere</strong> &mdash; the photos, videos, reels, and stories a creator produces for your campaign can be reused across your own social channels, your website, your ads, and your email marketing. You are not just paying for reach &mdash; you are paying for content.</li>
+            <li><strong>Access to hard-to-reach audiences</strong> &mdash; if you sell to Gen Z, busy mothers, gamers, fitness fanatics, or any specific community &mdash; there are influencers with that exact audience. You cannot reach them efficiently with traditional ads, but you can through the right creators.</li>
+            <li><strong>Ad-blocker-proof</strong> &mdash; more than 40% of internet users use ad blockers. Digital ads get blocked, but influencer content looks like normal social media &mdash; so it gets seen, watched, and engaged with.</li>
+            <li><strong>Social proof that compounds</strong> &mdash; multiple creators recommending the same product builds a wave of social proof that reinforces itself. Audiences see your brand repeatedly, from different trusted voices, and start to feel they discovered it themselves.</li>
+            <li><strong>Faster brand awareness</strong> &mdash; influencer marketing can build real brand awareness in weeks, not months. A single campaign with the right creators can reach more relevant people than months of paid ads.</li>
+            <li><strong>Real engagement, not just impressions</strong> &mdash; influencer campaigns generate comments, shares, saves, and DMs &mdash; not just views. That engagement is measurable, meaningful, and directly linked to buying intent.</li>
+            <li><strong>Boost to SEO and social together</strong> &mdash; influencer posts create mentions of your brand across social media, which boosts your social presence, your social proof, and your brand search volume. That feeds directly into your SEO and your AIO.</li>
+            <li><strong>Direct-to-consumer sales</strong> &mdash; with trackable links, promo codes, and shoppable content, you can measure exactly how much revenue each influencer generates. That makes influencer marketing one of the most measurable channels you can run.</li>
+            <li><strong>Storytelling that ads cannot match</strong> &mdash; a 30-second ad tells a feature. A creator's video tells a story. That story &mdash; real, personal, authentic &mdash; is what makes people buy. Influencers tell your story better than any ad agency can.</li>
+            <li><strong>Works for every size of business</strong> &mdash; from a one-person startup to a global brand. You can start with nano influencers for £50–200 per post and scale up as you grow. There is no minimum spend.</li>
+            <li><strong>Builds real relationships</strong> &mdash; a good influencer partnership is not one-off. Creators who love your brand keep posting about it for free after the paid campaign ends. That ongoing advocacy is priceless.</li>
+          </ul>
+
+          <div class="callout">
+            <strong>The bottom line:</strong> influencer marketing turns real people with real audiences into your most effective brand advocates. For businesses that want to grow through trust, not interruption, it is one of the highest-ROI channels available.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ NICHES ============ -->
+    <section class="section about" id="niches" aria-labelledby="niches-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> The Niches We Cover</p>
+          <h2 id="niches-title" class="section-title">Every niche. <em>Every audience.</em></h2>
+          <p class="section-intro">We have vetted influencers across every major niche — and if we do not have exactly what you need, we will find it. Here are the niches we work with most.</p>
+        </header>
+
+        <ul class="niche-grid" data-reveal>
+
+          <li class="niche-card">
+            <span class="niche-label">Beauty</span>
+            <h3>Beauty &amp; Cosmetics</h3>
+            <p>Skincare, makeup, haircare, wellness, and personal care creators — from micro-influencers with loyal followings to macro influencers with serious reach.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Tech</span>
+            <h3>Tech &amp; Gadgets</h3>
+            <p>Phone reviewers, app experts, gadget testers, gaming hardware creators, and tech YouTubers who talk about new products every day.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Fashion</span>
+            <h3>Fashion &amp; Style</h3>
+            <p>Style influencers, fashion bloggers, outfit creators, and stylists — perfect for clothing, accessories, jewellery, footwear, and luxury brands.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Fitness</span>
+            <h3>Fitness &amp; Wellness</h3>
+            <p>Gym influencers, personal trainers, yoga instructors, nutritionists, and wellness coaches who help audiences build healthier lives.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Lifestyle</span>
+            <h3>Lifestyle &amp; Daily Life</h3>
+            <p>Lifestyle creators, day-in-the-life vloggers, home and interiors influencers, and everyday people whose audiences are broad and engaged.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Business</span>
+            <h3>Business &amp; Finance</h3>
+            <p>Entrepreneurs, business coaches, finance creators, investors, and B2B thought leaders — reaching professionals and business audiences.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Food</span>
+            <h3>Food &amp; Cooking</h3>
+            <p>Chefs, food bloggers, recipe creators, restaurant reviewers, and home cooks — perfect for food products, restaurants, and kitchen brands.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Travel</span>
+            <h3>Travel &amp; Hospitality</h3>
+            <p>Travel bloggers, destination influencers, hotel reviewers, and explorers — ideal for tourism, hospitality, airlines, and travel services.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Gaming</span>
+            <h3>Gaming &amp; Esports</h3>
+            <p>Gamers, streamers, esports personalities, and gaming YouTubers — for game releases, gaming gear, and products targeting younger audiences.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Family</span>
+            <h3>Family &amp; Parenting</h3>
+            <p>Mum bloggers, dad vloggers, family creators, and parenting influencers — perfect for children's products, home goods, and family services.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">Education</span>
+            <h3>Education &amp; Learning</h3>
+            <p>Teachers, educators, tutors, course creators, and educational YouTubers — for courses, apps, books, and learning platforms.</p>
+          </li>
+
+          <li class="niche-card">
+            <span class="niche-label">More</span>
+            <h3>And Every Other Niche</h3>
+            <p>Automotive, DIY, pets, sports, music, arts, photography, real estate, healthcare — if there is an audience, there is an influencer who speaks to them.</p>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Not seeing your niche?</strong> We have access to influencers across every category — if we do not have someone ready in your specific niche, we can find and vet one for you. Tell us what you are looking for and we will come back with options.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TIERS ============ -->
+    <section class="section divisions" id="tiers" aria-labelledby="tiers-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Influencer Tiers</p>
+          <h2 id="tiers-title" class="section-title">Every size of influencer. <em>Every budget.</em></h2>
+          <p class="section-intro">Influencers are grouped by how many followers they have — and each tier has its own strengths, engagement rates, and price points. We work with all four tiers.</p>
+        </header>
+
+        <ul class="tier-grid" data-reveal>
+
+          <li class="tier-card">
+            <span class="tier-name">Nano</span>
+            <span class="tier-size">1K – 10K followers</span>
+            <p>Highest engagement rates of any tier. Often 3–5% engagement. Perfect for local businesses, hyper-targeted campaigns, and building brand trust at scale — often £50–£200 per post.</p>
+          </li>
+
+          <li class="tier-card">
+            <span class="tier-name">Micro</span>
+            <span class="tier-size">10K – 100K followers</span>
+            <p>Strong engagement and strong value. Micro influencers have loyal, engaged audiences and often deliver the highest ROI per pound spent — usually £200–£1,000 per post.</p>
+          </li>
+
+          <li class="tier-card">
+            <span class="tier-name">Macro</span>
+            <span class="tier-size">100K – 1M followers</span>
+            <p>Serious reach and recognition. Great for brand awareness campaigns, product launches, and building credibility — typically £1,000–£10,000 per post.</p>
+          </li>
+
+          <li class="tier-card">
+            <span class="tier-name">Mega</span>
+            <span class="tier-size">1M+ followers</span>
+            <p>Celebrity-level reach. Best for large product launches, national campaigns, and mass brand awareness. Prices vary widely — often £10,000+ per post.</p>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Which tier is right for you?</strong> The answer is often "more than one." The strongest influencer campaigns usually combine a few macro influencers for reach with a large group of micro and nano influencers for trust and conversion. We will design the right mix for your goals and budget.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE FIND INFLUENCERS ============ -->
+    <section class="section about" id="how-we-find" aria-labelledby="how-we-find-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> How We Find Influencers</p>
+          <h2 id="how-we-find-title" class="section-title">Vetted, matched, <em>ready to go</em>.</h2>
+          <p class="section-intro">Anyone can send a DM to an influencer. Finding the right ones &mdash; for your brand, your audience, and your goals &mdash; is what actually matters. Here is exactly how we do it.</p>
+        </header>
+
+        <div class="method-block" data-reveal>
+          <h3>01 — Audience Analysis</h3>
+          <p>Before we look at any influencer, we look at your audience. Who are your customers? Where do they live? What do they care about? What accounts do they follow? We build a detailed picture of the audience you want to reach &mdash; and then we look for influencers whose followers match it.</p>
+          <p>Matching an influencer by follower count alone is the wrong approach. The right influencer has the right audience &mdash; not just a big one. This step ensures the people who see the campaign are the people who might actually buy.</p>
+          <ul class="method-tags">
+            <li>Audience profiling</li>
+            <li>Demographic matching</li>
+            <li>Platform selection</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>02 — Niche &amp; Relevance Research</h3>
+          <p>We search across Instagram, TikTok, YouTube, LinkedIn, X and Pinterest for creators whose content aligns with your brand, your values, and your category. We look for creators who genuinely use or care about the kind of product you are selling &mdash; because audiences can tell the difference between a paid plug and a real recommendation.</p>
+          <p>We also check for relevance signals: are their past brand partnerships relevant to your industry? Have they worked with competitors? Do their content topics overlap with your brand? This is what separates a good fit from a mismatch.</p>
+          <ul class="method-tags">
+            <li>Platform search</li>
+            <li>Content review</li>
+            <li>Brand fit analysis</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>03 — Authenticity &amp; Fraud Screening</h3>
+          <p>Influencer fraud is a real problem. Fake followers, bot engagement, bought likes &mdash; a lot of influencers look bigger on paper than they actually are. We screen every influencer for authenticity before we recommend them to you.</p>
+          <p>We check follower-to-engagement ratios, look for suspicious follower growth patterns, examine comment quality, and use specialist tools to audit their audience quality. If more than a small percentage of their followers are fake or inactive, they do not make the cut. Every influencer in our pool has passed this screen.</p>
+          <ul class="method-tags">
+            <li>Follower authenticity</li>
+            <li>Engagement analysis</li>
+            <li>Comment quality check</li>
+            <li>Growth pattern audit</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>04 — Vetting for Brand Safety</h3>
+          <p>Your brand needs to be associated with creators you are proud to be seen with. We review each influencer's content history for anything that could be a problem: controversial statements, offensive content, legal issues, past scandals, or associations that could reflect badly on your brand.</p>
+          <p>We also check for values alignment. Does this creator's personal brand match the values you want to associate with? A beauty brand should not partner with a creator known for controversial health claims. A family brand should not partner with a creator known for shock content. This step ensures that every partnership actually reflects the brand you are building.</p>
+          <ul class="method-tags">
+            <li>Content history review</li>
+            <li>Values alignment</li>
+            <li>Risk assessment</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>05 — Outreach &amp; Relationship Building</h3>
+          <p>Once we have a shortlist, we reach out to each influencer directly. We present your campaign to them personally &mdash; not via a mass email, but with a real proposal that shows them why your brand is a good fit for their audience.</p>
+          <p>Because we have been building relationships with creators for years, we have a strong response rate &mdash; and often a much better rate than brands that approach influencers cold. Many of our influencers have worked with us repeatedly &mdash; because they trust the campaigns we put together.</p>
+          <ul class="method-tags">
+            <li>Direct outreach</li>
+            <li>Personal proposals</li>
+            <li>Long-term relationships</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>06 — Campaign Briefing &amp; Creative</h3>
+          <p>Once we have our roster confirmed, we write a detailed creative brief for each influencer. The brief covers your brand story, key messages, product details, the deliverables required, timelines, and any hashtags, links, or promo codes to use.</p>
+          <p>At the same time, we give the influencer creative freedom. The whole point of influencer marketing is that the content comes from them &mdash; in their voice, their style, their way. Too much control makes it look like an ad. The right balance gives them a clear brief and the freedom to make it feel real.</p>
+          <ul class="method-tags">
+            <li>Brand briefing</li>
+            <li>Creative direction</li>
+            <li>Deliverables checklist</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>07 — Performance Tracking &amp; Reporting</h3>
+          <p>Every campaign is tracked end to end. Reach, impressions, engagement, clicks, promo code redemptions, and conversions &mdash; we measure all of it. That means you know exactly what each influencer delivered, what each partnership achieved, and what the ROI of the campaign actually was.</p>
+          <p>We deliver a clear, honest report after every campaign showing what worked, what didn't, and what we would do differently next time. That is how each campaign is better than the last.</p>
+          <ul class="method-tags">
+            <li>Reach &amp; impressions</li>
+            <li>Engagement metrics</li>
+            <li>Click tracking</li>
+            <li>Conversion data</li>
+            <li>ROI reporting</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ OUR POOL ============ -->
+    <section class="section divisions" id="pool" aria-labelledby="pool-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> Our Influencer Pool</p>
+          <h2 id="pool-title" class="section-title">1,000+ influencers. <em>Vetted. Ready. Global.</em></h2>
+          <p class="section-intro">We maintain a ready pool of vetted creators across every major niche and platform. When you work with us, you do not wait weeks for us to find the right influencers &mdash; you get a curated shortlist almost immediately.</p>
+        </header>
+
+        <div class="about-grid about-grid--flip" data-reveal>
+          <div class="about-media">
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1766963031371-403a906c5bc9?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="A creator creating content on social media for brand promotion">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">Pool</span>
+              <span class="plate-number">1,000+</span>
+              <span class="plate-label">Ready to mobilise</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-index">07</span> The Advantage</p>
+            <h3 class="section-title" style="font-size: clamp(1.8rem, 2.8vw, 2.4rem);">A network we have already <em>built, screened, and tested</em>.</h3>
+            <p class="lead">The hardest part of influencer marketing is not setting up the campaign. It is finding influencers who are actually good, actually work, and actually fit your brand. We have already done that work.</p>
+            <p>Our pool includes creators across every major platform — Instagram, TikTok, YouTube, LinkedIn, X, Pinterest, and more. From nano influencers with 2K engaged followers to mega influencers with millions. From beauty and fashion to tech and finance. Across every niche, every platform, every tier, every budget.</p>
+            <p>What does that mean for you? It means you can move fast. You do not wait 4–6 weeks for an agency to hunt down influencers one by one. You tell us what you need, we come back with a shortlist — and we can start briefing within days.</p>
+          </div>
+        </div>
+
+        <ul class="feature-grid" data-reveal style="margin-top: 2.5rem;">
+
+          <li class="feature-card">
+            <h3>Vetted Creators</h3>
+            <p>Every influencer in our pool has passed authenticity, engagement, brand safety, and values alignment checks. No fake followers, no bought likes, no problematic content.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Every Major Niche</h3>
+            <p>Beauty, tech, fashion, fitness, lifestyle, business, food, travel, gaming, family, education, and beyond — we have creators across every category your brand could belong to.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Every Platform</h3>
+            <p>Instagram, TikTok, YouTube, LinkedIn, X, Pinterest, Threads — whichever platforms your audience uses, we have creators on them.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Every Tier</h3>
+            <p>Nano, micro, macro, mega. Small budgets and big campaigns both have options. We build the right mix for your goals and your budget.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Global Reach</h3>
+            <p>Creators across the UK, Europe, Africa, the Middle East, North America, Asia, and beyond — for campaigns that need to reach specific countries or global audiences.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Ready to Move Fast</h3>
+            <p>Because we have an existing pool, we can usually provide a shortlist within days — not weeks. That means campaigns go live faster, and you do not miss the moment.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Relationship-Based</h3>
+            <p>We do not do cold emails. Many of our influencers have worked with us before, so our outreach has a much higher response rate than brands starting cold.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Repeatable Campaigns</h3>
+            <p>When an influencer works well for your brand, we can go back to them for future campaigns. Long-term creator relationships are where influencer marketing really pays off.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Content You Keep</h3>
+            <p>Every photo, video, reel, story, and post created for your campaign can be reused across your own channels — you are not just paying for reach, you are paying for content you own.</p>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Want to see who we have?</strong> Tell us your niche, your audience, and your goals &mdash; we will send back a shortlist of matching creators, with their stats, their rates, and their relevant past work. You pick who you want. We handle everything else.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DELIVER ============ -->
+    <section class="section about" id="deliverables" aria-labelledby="deliverables-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> What We Deliver</p>
+          <h2 id="deliverables-title" class="section-title">Everything included in <em>an influencer campaign</em>.</h2>
+          <p class="section-intro">A full influencer marketing engagement covers the whole process from strategy through to reporting. Here is exactly what is included.</p>
+        </header>
+
+        <ul class="feature-grid" data-reveal>
+
+          <li class="feature-card">
+            <h3>Strategy &amp; Campaign Planning</h3>
+            <p>Clear strategy: which platforms, which niches, which tiers, which influencers, what deliverables, what budget, what to measure. Everything agreed before a single DM goes out.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Influencer Sourcing</h3>
+            <p>We source from our existing vetted pool — and search wider if needed. Every influencer passes our authenticity, brand safety, and fit checks before being recommended.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Outreach &amp; Negotiation</h3>
+            <p>We handle all the outreach, back-and-forth, and negotiation with influencers. You do not have to send a single message or negotiate a single rate.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Creative Brief Writing</h3>
+            <p>A detailed, professional creative brief for every influencer — brand story, key messages, product details, deliverables, hashtags, links, promo codes, and timelines.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Campaign Coordination</h3>
+            <p>Managing the campaign end-to-end: briefing, scheduling, confirming deliverables, chasing deliverables, coordinating across the whole roster, ensuring everything goes live on time.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Content Review &amp; Approval</h3>
+            <p>We review every piece of content before it goes live to make sure it aligns with your brief, your brand guidelines, and your expectations — while keeping the content authentic.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Performance Tracking</h3>
+            <p>Every campaign is tracked — reach, impressions, engagement, clicks, promo code redemptions, conversions, and ROI. We measure everything that matters.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Reporting &amp; Insights</h3>
+            <p>Clear, honest post-campaign report showing what worked, what did not, which influencers performed best, and recommendations for the next campaign.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Content Rights &amp; Reuse</h3>
+            <p>We negotiate usage rights on your behalf, so the content created for the campaign can be reused across your own channels, your website, your ads, and your email marketing.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section divisions" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">09</span> How We Work</p>
+          <h2 id="process-title" class="section-title">From brief to <em>campaign live</em>.</h2>
+          <p class="section-intro">Every influencer campaign follows the same sequence — so you know exactly what happens, in what order, and what results to expect.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Discovery &amp; Brief</h3>
+            <p>We start with a conversation about your brand, your audience, your goals, your budget, and your timeline. We ask the questions that shape the right campaign.</p>
+          </li>
+          <li>
+            <h3>Strategy &amp; Influencer Shortlist</h3>
+            <p>You receive a clear campaign strategy and a shortlist of matching influencers from our pool — with their stats, their rates, and their relevant past work. You pick who you want to work with.</p>
+          </li>
+          <li>
+            <h3>Outreach &amp; Negotiation</h3>
+            <p>We reach out to every influencer on your confirmed list, present the campaign, negotiate rates, and confirm availability. You do not handle any of this &mdash; we do.</p>
+          </li>
+          <li>
+            <h3>Briefing &amp; Content Creation</h3>
+            <p>We write and send the creative brief to each influencer. They produce the content — photos, videos, reels, stories, posts — in their own style, in line with your brief.</p>
+          </li>
+          <li>
+            <h3>Content Review &amp; Approval</h3>
+            <p>We review every piece of content before it goes live. If it needs adjustment, we handle the back-and-forth with the influencer. If it is ready, we approve it for publication.</p>
+          </li>
+          <li>
+            <h3>Campaign Live &amp; Monitoring</h3>
+            <p>The campaign goes live. We monitor everything in real time — reach, engagement, clicks, conversions — and are on hand in case anything needs adjusting during the live period.</p>
+          </li>
+          <li>
+            <h3>Performance Report &amp; Insights</h3>
+            <p>After the campaign, you receive a full report: what worked, what did not, which influencers delivered best, what the ROI was, and what we recommend for next time.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section about" id="why-us" aria-labelledby="why-us-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">10</span> Why AM Marketing</p>
+          <h2 id="why-us-title" class="section-title">What makes our influencer marketing <em>different</em>.</h2>
+          <p class="section-intro">Six reasons brands choose us to run their influencer campaigns &mdash; and stay with us as their brand grows.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>1,000+ Vetted Influencers Ready</h3>
+            <p>We do not start from scratch on every campaign. Our pool of 1,000+ vetted creators across every niche and platform means you get a shortlist in days, not weeks.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Genuine Vetting, Not Lip Service</h3>
+            <p>We actually screen for authenticity, engagement, brand safety, and values alignment. If an influencer has fake followers or problematic content, they do not make our pool.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Full-Service — We Handle Everything</h3>
+            <p>Strategy, sourcing, outreach, negotiation, briefing, coordination, review, tracking, reporting — we do it all. You do not have to send a single DM or chase a single deliverable.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Real Reporting, Real ROI</h3>
+            <p>We track everything: reach, impressions, engagement, clicks, conversions, ROI. You see exactly what each influencer delivered and what the campaign actually achieved.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Long-Term Creator Relationships</h3>
+            <p>Because we have worked with our influencers before, we get better rates, better response rates, and better creative. Creators who trust us deliver better work.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Integrated With Everything Else</h3>
+            <p>Influencer marketing works best when it is part of a wider strategy. We also do websites, social media, SEO, AIO and affiliate — all coordinated with your influencer campaigns so you get the most from every pound spent.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to let influencers take your brand up?</h2>
+          <p>Tell us about your brand, your niche, your goals. We will come back with a shortlist of matching influencers and a campaign plan.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Start a Campaign</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">11</span> Start a Campaign</p>
+          <h2 id="contact-title" class="section-title">Let's Build Your Influencer Campaign.</h2>
+          <p class="lead">Send us your brand, your niche, your goals, and your budget &mdash; we will come back with a shortlist of matching influencers and a campaign plan.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Enquiry Type</dt>
+              <dd>Select the relevant enquiry type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Marketing — Influencer Marketing">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company / Brand Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company or Brand Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Influencer Campaign — Full Service">Influencer Campaign — Full Service</option>
+                  <option value="Influencer Shortlist Only">Influencer Shortlist Only</option>
+                  <option value="Single Campaign (One-Off)">Single Campaign (One-Off)</option>
+                  <option value="Ongoing Campaign (Monthly)">Ongoing Campaign (Monthly)</option>
+                  <option value="Product Launch Campaign">Product Launch Campaign</option>
+                  <option value="Brand Awareness Campaign">Brand Awareness Campaign</option>
+                  <option value="Nano / Micro Influencers">Nano / Micro Influencers</option>
+                  <option value="Macro / Mega Influencers">Macro / Mega Influencers</option>
+                  <option value="Mixed Tiers Campaign">Mixed Tiers Campaign</option>
+                  <option value="Beauty &amp; Cosmetics">Beauty &amp; Cosmetics</option>
+                  <option value="Tech &amp; Gadgets">Tech &amp; Gadgets</option>
+                  <option value="Fashion &amp; Style">Fashion &amp; Style</option>
+                  <option value="Fitness &amp; Wellness">Fitness &amp; Wellness</option>
+                  <option value="Lifestyle">Lifestyle</option>
+                  <option value="Business &amp; Finance">Business &amp; Finance</option>
+                  <option value="Food &amp; Cooking">Food &amp; Cooking</option>
+                  <option value="Travel &amp; Hospitality">Travel &amp; Hospitality</option>
+                  <option value="Gaming &amp; Esports">Gaming &amp; Esports</option>
+                  <option value="Other Niche">Other Niche</option>
+                  <option value="General Influencer Enquiry">General Influencer Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Campaign Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about your brand, your niche, your goals, your budget, and your timeline" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Marketing influencer team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Marketing — home">
+            <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Marketing</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Marketing builds websites, runs social media, delivers SEO and AI optimisation, and connects brands with a ready pool of influencers and affiliate partners. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Influencer Marketing</h3>
+          <ul>
+            <li><a href="#why">Why Influencers</a></li>
+            <li><a href="#niches">Niches We Cover</a></li>
+            <li><a href="#tiers">Influencer Tiers</a></li>
+            <li><a href="#how-we-find">How We Find Influencers</a></li>
+            <li><a href="#pool">Our Influencer Pool</a></li>
+            <li><a href="#deliverables">What We Deliver</a></li>
+            <li><a href="#contact">Start a Campaign</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">AM Marketing</h3>
+          <ul>
+            <li><a href="/">Marketing Home</a></li>
+            <li><a href="/website-design-development">Website Design &amp; Development</a></li>
+            <li><a href="/social-media-marketing">Social Media Marketing</a></li>
+            <li><a href="/ai-optimisation">AI Optimisation (AIO)</a></li>
+            <li><a href="/seo">Search Engine Optimisation</a></li>
+            <li><a href="/influencer-marketing">Influencer Marketing</a></li>
+            <li><a href="/#services">All Services</a></li>
+            <li><a href="/#network">The Influence Network</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
