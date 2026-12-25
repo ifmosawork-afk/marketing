@@ -1,0 +1,1182 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Social Media Marketing | Organic, Paid &amp; Community — Instagram, TikTok, LinkedIn, Facebook, X, YouTube | AM Marketing</title>
+  <meta name="description" content="Social media marketing for businesses and personal accounts — organic content, paid ads, community management and influencer collaboration across Instagram, TikTok, LinkedIn, Facebook, X and YouTube.">
+  <link rel="canonical" href="https://marketing.am-internationalgroup.com/social-media-marketing">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Marketing">
+  <meta property="og:title" content="Social Media Marketing | AM Marketing">
+  <meta property="og:description" content="Organic content, paid ads, community management and influencer collaboration across the platforms your customers actually use.">
+  <meta property="og:url" content="https://marketing.am-internationalgroup.com/social-media-marketing">
+  <meta property="og:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+  <meta property="og:image:alt" content="AM Marketing logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Social Media Marketing | AM Marketing">
+  <meta name="twitter:description" content="Organic content, paid ads, community management across every major platform.">
+  <meta name="twitter:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/marketing-logo.webp">
+  <link rel="apple-touch-icon" href="/marketing-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ SOCIAL MEDIA MARKETING PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Narrow text-only sections */
+    .text-narrow {
+      max-width: 52rem;
+      margin: 0;
+    }
+    .text-narrow > p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.1em;
+    }
+    .text-narrow > p.lead {
+      color: var(--text);
+      font-size: clamp(1.15rem, 1.6vw, 1.3rem);
+      font-weight: 300;
+    }
+
+    /* Two-column text blocks */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 3.5rem;
+      margin-top: 2.5rem;
+    }
+    .two-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+    }
+    .two-col p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0 0 1rem;
+    }
+
+    /* Deep list */
+    .deep-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Platform cards grid */
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .platform-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .platform-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .platform-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.9rem;
+    }
+    .platform-name {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      line-height: 1.1;
+      margin: 0;
+      color: var(--silver-light);
+    }
+    .platform-stat {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-dark);
+      white-space: nowrap;
+    }
+    .platform-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 1rem;
+      line-height: 1.55;
+    }
+    .platform-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+    .platform-list li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .platform-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .platform-best {
+      margin-top: 1rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--silver);
+      font-weight: 500;
+    }
+    .platform-best strong { color: var(--silver-light); }
+
+    /* Step list */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Feature cards */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Stats strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Value cards */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Two-column how-we-help cards */
+    .help-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: 2.5rem;
+      list-style: none;
+      padding: 0;
+    }
+    .help-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .help-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .help-label {
+      display: inline-block;
+      margin-bottom: 0.8rem;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--burgundy);
+      color: var(--silver-light);
+      border-radius: 2px;
+    }
+    .help-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.15;
+      margin: 0 0 0.5rem;
+      color: var(--silver-light);
+    }
+    .help-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 1rem;
+      line-height: 1.55;
+    }
+    .help-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+    .help-list li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .help-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .platform-grid { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .value-grid { grid-template-columns: 1fr; }
+      .help-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Social Media Marketing",
+    "serviceType": "Social Media Marketing",
+    "url": "https://marketing.am-internationalgroup.com/social-media-marketing",
+    "description": "Organic content, community management and paid social across Instagram, TikTok, LinkedIn, Facebook, X and YouTube — for businesses and personal accounts.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Marketing",
+      "url": "https://marketing.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide"
+  }
+  </script>
+</head>
+<body class="has-hero marketing-page social-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Marketing — home">
+        <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Marketing</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Marketing Home</a></li>
+          <li><a class="nav-link is-active" href="/social-media-marketing" aria-current="page">Social Media</a></li>
+          <li><a class="nav-link" href="/#services">All Services</a></li>
+          <li><a class="nav-link" href="/#network">Network</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1724862936518-ae7fcfc052c1?q=80&w=687&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Marketing &middot; Social Media Marketing</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Stop the Scroll.</span>
+            <span class="line line-accent">Build the Audience.</span>
+            <span class="line">Win the Sale.</span>
+          </h1>
+          <p class="hero-lead">Organic content, community management and paid social across the platforms your customers actually use &mdash; Instagram, TikTok, LinkedIn, Facebook, X and YouTube. For businesses and personal accounts that want to be seen.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Start a Campaign</a>
+            <a class="btn btn-outline" href="#platforms">Explore Platforms</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/marketing-logo.webp" width="720" height="851" alt="AM Marketing logo">
+          </div>
+          <figcaption>Content &middot; Ads &middot; Community</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Instagram</span><span>TikTok</span><span>LinkedIn</span><span>Facebook</span><span>X</span><span>YouTube</span><span>Organic Content</span><span>Paid Ads</span><span>Community Management</span><span>Reels</span><span>Stories</span><span>Short-Form Video</span><span>Influencers</span><span>Social Commerce</span>
+        <span>Instagram</span><span>TikTok</span><span>LinkedIn</span><span>Facebook</span><span>X</span><span>YouTube</span><span>Organic Content</span><span>Paid Ads</span><span>Community Management</span><span>Reels</span><span>Stories</span><span>Short-Form Video</span><span>Influencers</span><span>Social Commerce</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1594841403846-35ec251f07fc?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="A person scrolling social media on a phone">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Attention</span>
+            <span class="plate-number">1.7s</span>
+            <span class="plate-label">Average scroll stop</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Social Media Marketing</p>
+          <h2 id="about-title" class="section-title">The next scroll <em>is yours</em>.</h2>
+          <p class="lead">You have 1.7 seconds to stop a thumb. That's the whole game. If your content doesn't earn attention in that window, it gets scrolled past &mdash; and your brand disappears with it. We make sure the next scroll is yours.</p>
+          <p>Every day, billions of people scroll through their feeds looking for something worth stopping for. Something interesting. Something useful. Something that speaks to them. Most brands never stand out &mdash; their content blends into the noise and their message gets lost.</p>
+          <p>We do the opposite. We make content that people actually want to watch, read, and share. We build communities that engage back. And we run paid campaigns that turn attention into action &mdash; whether that means a follow, a click, or a sale.</p>
+
+          <ul class="pillars" aria-label="What we deliver">
+            <li>Content</li>
+            <li>Community</li>
+            <li>Paid Ads</li>
+            <li>Strategy</li>
+            <li>Growth</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the social team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE NUMBERS ============ -->
+    <section class="section divisions" id="numbers" aria-labelledby="numbers-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> The Numbers</p>
+          <h2 id="numbers-title" class="section-title">Social media is where your <em>customers already are</em>.</h2>
+          <p class="section-intro">More than five billion people use social media worldwide. It's not a trend, not a side channel, not a fad &mdash; it is the largest gathering of human attention in history. And it's happening every single day.</p>
+        </header>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">5.24B</span>
+            <span class="stat-label">Social media users worldwide — 60%+ of the world's population</span>
+          </li>
+          <li>
+            <span class="stat-value">2h 21m</span>
+            <span class="stat-label">Average time spent on social media per day, per user</span>
+          </li>
+          <li>
+            <span class="stat-value">76%</span>
+            <span class="stat-label">Of consumers have purchased something after seeing it on social media</span>
+          </li>
+          <li>
+            <span class="stat-value">71%</span>
+            <span class="stat-label">Of businesses use social media to market their products and services</span>
+          </li>
+        </ul>
+
+        <div class="text-narrow" data-reveal style="margin-top: 2.5rem;">
+          <p>The impact on business is direct and measurable:</p>
+
+          <ul class="deep-list">
+            <li><strong>Brand discovery</strong> &mdash; 66% of consumers have discovered a new brand on social media. If your brand isn't there, someone else's is.</li>
+            <li><strong>Purchase decisions</strong> &mdash; 74% of shoppers say social media influences their purchase decisions. Attention becomes revenue.</li>
+            <li><strong>Customer service</strong> &mdash; 76% of consumers expect businesses to respond to their social media messages &mdash; and most do so within 24 hours.</li>
+            <li><strong>Lead generation</strong> &mdash; 68% of consumers use social platforms to research products before buying. Your presence shapes their decision.</li>
+            <li><strong>Trust &amp; credibility</strong> &mdash; 68% of consumers trust information from social media. A strong, consistent presence builds trust before a conversation ever starts.</li>
+            <li><strong>Cost efficiency</strong> &mdash; social media ads can reach more people than TV, radio or print &mdash; at a fraction of the cost. A small budget, done right, can compete with the big players.</li>
+            <li><strong>Direct sales</strong> &mdash; social commerce &mdash; from Instagram Shop to TikTok Shop to Facebook Marketplace &mdash; lets people buy directly from your post, without ever leaving the app.</li>
+            <li><strong>Real-time feedback</strong> &mdash; comments, DMs, reviews and reactions give you immediate insight into what your customers think &mdash; no waiting for a quarterly report.</li>
+            <li><strong>Global reach</strong> &mdash; a phone and a good idea can reach an international audience. Social media is the only channel that levels the playing field this way.</li>
+            <li><strong>Compounding growth</strong> &mdash; an audience you build today keeps working for you. A follower who trusts you today is a customer tomorrow, and an advocate after that.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORMS ============ -->
+    <section class="section about" id="platforms" aria-labelledby="platforms-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> The Platforms</p>
+          <h2 id="platforms-title" class="section-title">Six platforms. <em>Every audience</em>.</h2>
+          <p class="section-intro">Each platform has its own language, its own audience, and its own rules. We work across all six &mdash; and we know which one fits which goal.</p>
+        </header>
+
+        <ul class="platform-grid" data-reveal>
+
+          <!-- Instagram -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">Instagram</h3>
+              <span class="platform-stat">2B+ monthly users</span>
+            </div>
+            <p>The platform where brand aesthetics live. 90% of Instagram users follow at least one business &mdash; making it the most brand-friendly platform on the internet.</p>
+            <ul class="platform-list">
+              <li>Reels, Stories, carousels &amp; static posts</li>
+              <li>Instagram Shop &amp; product tagging</li>
+              <li>Influencer collaborations (via our network)</li>
+              <li>Paid ads — feed, story, reels, explore</li>
+              <li>DM automation for lead capture</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Lifestyle brands, e-commerce, hospitality, fashion, fitness, food, personal brands.</p>
+          </li>
+
+          <!-- TikTok -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">TikTok</h3>
+              <span class="platform-stat">1.5B+ monthly users</span>
+            </div>
+            <p>The fastest-growing platform on the planet &mdash; and the only one where an unknown brand can go viral overnight. 90% of TikTok users open the app every single day.</p>
+            <ul class="platform-list">
+              <li>Short-form video — the core format</li>
+              <li>Trending sounds &amp; viral formats</li>
+              <li>TikTok Shop &amp; live shopping</li>
+              <li>Creator collaborations &amp; UGC</li>
+              <li>Paid ads — in-feed, spark, live</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Gen Z audiences, consumer products, entertainment, education, anything that benefits from viral reach.</p>
+          </li>
+
+          <!-- LinkedIn -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">LinkedIn</h3>
+              <span class="platform-stat">1B+ members</span>
+            </div>
+            <p>Where professionals, decision makers and B2B buyers live. If you sell to businesses or want to build professional authority, LinkedIn is where it happens.</p>
+            <ul class="platform-list">
+              <li>Company pages &amp; personal profiles</li>
+              <li>Thought leadership &amp; long-form posts</li>
+              <li>B2B lead generation</li>
+              <li>Targeted advertising — by role, industry, company</li>
+              <li>Recruitment &amp; employer branding</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> B2B companies, SaaS, consulting, recruitment, personal brands for professionals.</p>
+          </li>
+
+          <!-- Facebook -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">Facebook</h3>
+              <span class="platform-stat">3B+ monthly users</span>
+            </div>
+            <p>The largest user base of any social platform in the world. The demographics are broad, the audience is diverse, and it still drives real revenue for local businesses and online stores alike.</p>
+            <ul class="platform-list">
+              <li>Business pages &amp; local presence</li>
+              <li>Groups &amp; community building</li>
+              <li>Marketplace &amp; Facebook Shop</li>
+              <li>Paid ads — one of the best targeting systems online</li>
+              <li>Lead forms &amp; remarketing</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Local businesses, e-commerce, community brands, event promoters, service businesses.</p>
+          </li>
+
+          <!-- X -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">X (Twitter)</h3>
+              <span class="platform-stat">600M+ monthly users</span>
+            </div>
+            <p>Real-time conversation. Breaking news. Public opinion. X is where ideas spread fastest and where thought leadership is built in front of an audience that's paying attention.</p>
+            <ul class="platform-list">
+              <li>Real-time updates &amp; news</li>
+              <li>Threads &amp; long-form posts</li>
+              <li>Thought leadership &amp; industry commentary</li>
+              <li>Customer service &amp; public response</li>
+              <li>Paid ads — promoted posts &amp; trends</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Tech, news, media, finance, journalists, tech founders, public figures, anyone who needs to be in the conversation.</p>
+          </li>
+
+          <!-- YouTube -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">YouTube</h3>
+              <span class="platform-stat">2.5B+ monthly users</span>
+            </div>
+            <p>The world's second-largest search engine. More than 500 hours of video are uploaded every minute &mdash; and the ones that rank keep working for years, not days.</p>
+            <ul class="platform-list">
+              <li>Long-form video &amp; tutorials</li>
+              <li>YouTube Shorts — short-form</li>
+              <li>Search-optimised titles &amp; descriptions</li>
+              <li>Channel growth &amp; community tab</li>
+              <li>Paid ads — skippable, non-skippable, bumper</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Education, product demos, brand storytelling, long-form content, content that keeps earning views.</p>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Which platform should you be on?</strong> Not all of them. Not if they don't fit your audience. We help you choose the right platforms &mdash; the ones your customers actually use &mdash; and then we show up properly on each one. Depth beats breadth, every time.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE HELP ============ -->
+    <section class="section divisions" id="how-we-help" aria-labelledby="how-we-help-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> How We Help</p>
+          <h2 id="how-we-help-title" class="section-title">Businesses and personal accounts. <em>We grow both.</em></h2>
+          <p class="section-intro">Whether you are a company trying to reach new customers, or an individual building a personal brand &mdash; the strategy is different, and we know how to run both.</p>
+        </header>
+
+        <div class="about-grid about-grid--flip" data-reveal>
+          <div class="about-media">
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1563986768494-4dee2763ff3f?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="Social media content creation and community management">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">Business</span>
+              <span class="plate-number">+</span>
+              <span class="plate-label">Personal accounts</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-index">05</span> Two Paths, One Team</p>
+            <h3 class="section-title" style="font-size: clamp(1.8rem, 2.8vw, 2.4rem);">Different audiences. <em>Different goals.</em></h3>
+            <p class="lead">A business account wants sales, leads and brand awareness. A personal account wants followers, authority and opportunity. We do both &mdash; with the right strategy for each.</p>
+            <p>For businesses, we build the full presence: brand voice, content calendar, ads, community, reporting. For individuals, we build the personal brand: positioning, story, signature content, and the audience that follows.</p>
+          </div>
+        </div>
+
+        <ul class="help-grid" data-reveal>
+
+          <li class="help-card">
+            <span class="help-label">For Businesses</span>
+            <h3>Business Account Growth</h3>
+            <p>Turn your social media into a genuine channel for brand awareness, lead generation and direct sales. We handle the whole thing &mdash; strategy, content, ads, community, and reporting.</p>
+            <ul class="help-list">
+              <li>Brand voice &amp; identity across all platforms</li>
+              <li>Content strategy &amp; editorial calendar</li>
+              <li>Reels, short-form video &amp; static content</li>
+              <li>Paid social ads &amp; campaign management</li>
+              <li>Community management &amp; DM responses</li>
+              <li>Social commerce — Instagram, Facebook &amp; TikTok Shop</li>
+              <li>Influencer collaborations via our network</li>
+              <li>Monthly reporting with clear metrics</li>
+            </ul>
+          </li>
+
+          <li class="help-card">
+            <span class="help-label">For Personal Accounts</span>
+            <h3>Personal Brand Building</h3>
+            <p>Build the audience that opens doors &mdash; for your business, your career, your creative work, or your personal brand. Whether you're a founder, creator, or expert in your field.</p>
+            <ul class="help-list">
+              <li>Positioning &amp; narrative &mdash; what you stand for</li>
+              <li>Signature content pillars &amp; formats</li>
+              <li>Video content &amp; talking-head expertise</li>
+              <li>Thought leadership &amp; long-form writing</li>
+              <li>Audience growth across the right platforms</li>
+              <li>Creator monetisation strategies</li>
+              <li>Influencer partnerships &amp; brand deals</li>
+              <li>Profile optimisation for search &amp; discovery</li>
+            </ul>
+          </li>
+
+        </ul>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">90%</span>
+            <span class="stat-label">Of Instagram users follow at least one business</span>
+          </li>
+          <li>
+            <span class="stat-value">66%</span>
+            <span class="stat-label">Of consumers discovered a new brand on social media</span>
+          </li>
+          <li>
+            <span class="stat-value">74%</span>
+            <span class="stat-label">Of shoppers make purchase decisions based on social media</span>
+          </li>
+          <li>
+            <span class="stat-value">2.5B</span>
+            <span class="stat-label">YouTube users search the platform like a search engine every month</span>
+          </li>
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Content is the engine.</strong> Every account we grow is built on a foundation of real, useful content &mdash; not just ads. You have to earn the attention first. That's what we do: we make content people actually want to watch, and then we put it in front of the right audience.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DO / SERVICES ============ -->
+    <section class="section about" id="services" aria-labelledby="services-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> What We Do</p>
+          <h2 id="services-title" class="section-title">Every part of your social presence, <em>handled</em>.</h2>
+          <p class="section-intro">From strategy to content to ads to community &mdash; here's everything we can take off your plate.</p>
+        </header>
+
+        <ul class="feature-grid" data-reveal>
+
+          <li class="feature-card">
+            <h3>Content Creation</h3>
+            <p>Reels, short-form video, static posts, carousels, Stories, long-form posts, threads and more. Created by our team, tailored to your brand voice and your platform.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Content Strategy &amp; Calendar</h3>
+            <p>A clear editorial calendar for every platform &mdash; what to post, when to post, what the goal is, and how it ties to the wider campaign. No more "what should we post today?"</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Paid Social Ads</h3>
+            <p>Meta Ads, TikTok Ads, LinkedIn Ads, YouTube Ads, X Ads. We design, write, target, run and optimise every ad &mdash; with reporting that shows exactly what your money is doing.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Community Management</h3>
+            <p>We respond to comments, DMs, mentions and reviews &mdash; promptly, professionally, in your voice. We keep your community engaged and your reputation protected.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Influencer Marketing</h3>
+            <p>Via AM Marketing's Influence Network, we pair your brand with creators and influencers who will take it further &mdash; vetted, briefed, and performance-tracked.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Social Commerce</h3>
+            <p>Instagram Shop, Facebook Shop, TikTok Shop &mdash; we set up the storefronts, tag the products, and turn followers into buyers without them ever leaving the app.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Analytics &amp; Reporting</h3>
+            <p>Real numbers, not vanity metrics. Monthly reports that show reach, engagement, followers, clicks, conversions &mdash; and recommendations for what to do next.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Social Media Audit</h3>
+            <p>Starting from scratch or running an account that isn't working? We audit your current presence and give you a clear plan for what to fix, what to keep, and what to drop.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Platform Setup &amp; Optimisation</h3>
+            <p>Profile setup, bio optimisation, link management, pinned posts, highlight design, and everything else that makes a profile look professional and convert visitors.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section divisions" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> How We Work</p>
+          <h2 id="process-title" class="section-title">From strategy to <em>results</em>.</h2>
+          <p class="section-intro">Every engagement follows the same sequence &mdash; so you know exactly what happens, in what order, and what you get out of it.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Discovery &amp; Audit</h3>
+            <p>We review your current social presence, your audience, your competitors, your goals, and what's working or not. If you're starting from scratch, we start from your brand, your market, and your target customer.</p>
+          </li>
+          <li>
+            <h3>Strategy &amp; Plan</h3>
+            <p>You receive a clear social media strategy: which platforms, what content, what ads, what budget, what to measure. Everything agreed before any content goes live.</p>
+          </li>
+          <li>
+            <h3>Content Production</h3>
+            <p>We produce the content &mdash; photos, videos, graphics, copy &mdash; and put it through your approval before it goes out. Content is scheduled on a calendar you can see and edit.</p>
+          </li>
+          <li>
+            <h3>Publishing &amp; Community</h3>
+            <p>We post on schedule, manage your replies and DMs, and engage with your audience &mdash; in your voice, on your platforms, every day.</p>
+          </li>
+          <li>
+            <h3>Paid Campaigns</h3>
+            <p>We set up and manage your ad campaigns &mdash; targeting, creative, bidding, budgets, and daily monitoring &mdash; optimising for whatever goal matters most: reach, leads, sales, or followers.</p>
+          </li>
+          <li>
+            <h3>Reporting &amp; Iteration</h3>
+            <p>Monthly reports with real numbers and honest insights. What worked, what didn't, what we're doubling down on, what we're dropping. Then we do it again &mdash; better.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section about" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> Why AM Marketing</p>
+          <h2 id="why-title" class="section-title">What makes our social media <em>different</em>.</h2>
+          <p class="section-intro">Six reasons brands and personal accounts choose us to run their social media &mdash; and stay with us as they grow.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>Content That Stops the Scroll</h3>
+            <p>Not boring corporate posts. Real content that earns attention &mdash; created by a team who understands what makes people actually watch, read, and share.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Every Platform, Done Properly</h3>
+            <p>We don't post the same thing everywhere. Each platform gets content built for its format, its algorithm and its audience &mdash; from Reels to threads to Shorts.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Paid + Organic Together</h3>
+            <p>Organic builds trust and community. Paid amplifies what's working. We run both &mdash; as one strategy, not two separate campaigns.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Influencer Network Access</h3>
+            <p>Via AM Marketing's Influence Network, we have a ready pool of vetted creators across niches &mdash; ready to take your brand further, from launch to scale.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Real Reporting</h3>
+            <p>Numbers that matter &mdash; reach, engagement, followers, clicks, conversions, ROI. No vanity metrics, no fluff. You always know what your money is doing.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Full-Service Under One Roof</h3>
+            <p>Social media, websites, SEO, AIO, ads, influencers and affiliates &mdash; all delivered by one team. No finger-pointing between vendors, no missed handoffs.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to stop the scroll?</h2>
+          <p>Tell us about your business or personal brand &mdash; your goals, your audience, your platforms. We will come back with a strategy and a quote.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Start a Campaign</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">09</span> Start a Campaign</p>
+          <h2 id="contact-title" class="section-title">Let's Build Your Social Presence.</h2>
+          <p class="lead">Send us your goals, your platforms, and any specific campaigns you have in mind &mdash; and we will come back with a strategy, a plan, and a quote.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Enquiry Type</dt>
+              <dd>Select the relevant enquiry type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Marketing — Social Media Marketing">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company / Brand Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company or Brand Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Business — Content &amp; Organic Growth">Business — Content &amp; Organic Growth</option>
+                  <option value="Business — Paid Social Ads">Business — Paid Social Ads</option>
+                  <option value="Business — Full Management">Business — Full Management</option>
+                  <option value="Personal — Personal Brand">Personal — Personal Brand</option>
+                  <option value="Personal — Content Creation">Personal — Content Creation</option>
+                  <option value="Personal — Influencer / Creator">Personal — Influencer / Creator</option>
+                  <option value="Instagram">Instagram</option>
+                  <option value="TikTok">TikTok</option>
+                  <option value="LinkedIn">LinkedIn</option>
+                  <option value="Facebook">Facebook</option>
+                  <option value="X (Twitter)">X (Twitter)</option>
+                  <option value="YouTube">YouTube</option>
+                  <option value="Multiple Platforms">Multiple Platforms</option>
+                  <option value="Social Media Audit">Social Media Audit</option>
+                  <option value="Influencer Collaboration">Influencer Collaboration</option>
+                  <option value="General Social Media Enquiry">General Social Media Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about your brand, your goals, and the platforms you're interested in" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Marketing social team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Marketing — home">
+            <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Marketing</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Marketing builds websites, runs social media, delivers SEO and AI optimisation, and connects brands with a ready pool of influencers and affiliate partners. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Social Media</h3>
+          <ul>
+            <li><a href="#about">About Social Media</a></li>
+            <li><a href="#numbers">The Numbers</a></li>
+            <li><a href="#platforms">Platforms</a></li>
+            <li><a href="#how-we-help">How We Help</a></li>
+            <li><a href="#services">What We Do</a></li>
+            <li><a href="#process">How We Work</a></li>
+            <li><a href="#contact">Start a Campaign</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">AM Marketing</h3>
+          <ul>
+            <li><a href="/">Marketing Home</a></li>
+            <li><a href="/website-design-development">Website Design &amp; Development</a></li>
+            <li><a href="/social-media-marketing">Social Media Marketing</a></li>
+            <li><a href="/#services">All Services</a></li>
+            <li><a href="/#network">The Influence Network</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
