@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Optimisation (AIO) | Get Found in ChatGPT, Gemini &amp; Perplexity | AM Marketing</title>
+  <meta name="description" content="AI Optimisation (AIO) — get your brand cited in AI search and chat. We optimise your content, structured data, entity presence and authority so ChatGPT, Gemini, Perplexity and Claude cite you when people ask.">
+  <link rel="canonical" href="https://marketing.am-internationalgroup.com/ai-optimisation">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Marketing">
+  <meta property="og:title" content="AI Optimisation (AIO) | Get Found in AI Search and Chat">
+  <meta property="og:description" content="Get your brand cited by ChatGPT, Gemini, Perplexity and Claude — content, structured data, entity presence and authority optimised for AI.">
+  <meta property="og:url" content="https://marketing.am-internationalgroup.com/ai-optimisation">
+  <meta property="og:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+  <meta property="og:image:alt" content="AM Marketing logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="AI Optimisation (AIO) | AM Marketing">
+  <meta name="twitter:description" content="Get found in AI search and chat — ChatGPT, Gemini, Perplexity, Claude.">
+  <meta name="twitter:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/marketing-logo.webp">
+  <link rel="apple-touch-icon" href="/marketing-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ AI OPTIMISATION PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Narrow text-only sections */
+    .text-narrow {
+      max-width: 52rem;
+      margin: 0;
+    }
+    .text-narrow > p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.1em;
+    }
+    .text-narrow > p.lead {
+      color: var(--text);
+      font-size: clamp(1.15rem, 1.6vw, 1.3rem);
+      font-weight: 300;
+    }
+
+    /* Two-column text blocks */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 3.5rem;
+      margin-top: 2.5rem;
+    }
+    .two-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+    }
+    .two-col p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0 0 1rem;
+    }
+
+    /* Deep list */
+    .deep-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Platform cards grid */
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .platform-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .platform-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .platform-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 1rem;
+      margin-bottom: 0.9rem;
+    }
+    .platform-name {
+      font-family: var(--font-display);
+      font-size: 1.75rem;
+      line-height: 1.1;
+      margin: 0;
+      color: var(--silver-light);
+    }
+    .platform-stat {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--silver-dark);
+      white-space: nowrap;
+    }
+    .platform-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 1rem;
+      line-height: 1.55;
+    }
+    .platform-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+    .platform-list li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .platform-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .platform-best {
+      margin-top: 1rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--silver);
+      font-weight: 500;
+    }
+    .platform-best strong { color: var(--silver-light); }
+
+    /* Step list */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Feature cards */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Stats strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Value cards */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Method block — 6 steps with richer content */
+    .method-block {
+      margin-top: 2.5rem;
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+    }
+    .method-block h3 {
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1.15;
+      margin: 0 0 0.8rem;
+      color: var(--silver-light);
+    }
+    .method-block p {
+      font-size: 0.93rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin: 0 0 1rem;
+    }
+    .method-block p:last-child { margin-bottom: 0; }
+    .method-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .method-tags li {
+      padding: 0.3rem 0.7rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .platform-grid { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .value-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1738107445898-2ea37e291bca?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "AI Optimisation (AIO)",
+    "serviceType": "AI Search Optimisation",
+    "url": "https://marketing.am-internationalgroup.com/ai-optimisation",
+    "description": "AI Optimisation (AIO) — get found in AI search and chat. We optimise your content, structured data, entity presence and authority so language models like ChatGPT, Gemini and Perplexity cite your brand when people ask.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Marketing",
+      "url": "https://marketing.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide"
+  }
+  </script>
+</head>
+<body class="has-hero marketing-page aio-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Marketing — home">
+        <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Marketing</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Marketing Home</a></li>
+          <li><a class="nav-link is-active" href="/ai-optimisation" aria-current="page">AI Optimisation</a></li>
+          <li><a class="nav-link" href="/#services">All Services</a></li>
+          <li><a class="nav-link" href="/#network">Network</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1738107445898-2ea37e291bca?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Marketing &middot; AI Optimisation (AIO)</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Get Found in AI.</span>
+            <span class="line line-accent">Get Cited by ChatGPT.</span>
+            <span class="line">Get Chosen Everywhere.</span>
+          </h1>
+          <p class="hero-lead">People are asking AI instead of searching Google. We optimise your content, structured data, entity presence and authority so language models like ChatGPT, Gemini and Perplexity cite your brand when people ask.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Start AIO</a>
+            <a class="btn btn-outline" href="#numbers">See the Numbers</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/marketing-logo.webp" width="720" height="851" alt="AM Marketing logo">
+          </div>
+          <figcaption>ChatGPT &middot; Gemini &middot; Perplexity</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Claude</span><span>Copilot</span><span>AI Search</span><span>Structured Data</span><span>Entity SEO</span><span>Schema Markup</span><span>AI Citations</span><span>Zero-Click Search</span><span>llms.txt</span><span>RAG Optimisation</span>
+        <span>ChatGPT</span><span>Gemini</span><span>Perplexity</span><span>Claude</span><span>Copilot</span><span>AI Search</span><span>Structured Data</span><span>Entity SEO</span><span>Schema Markup</span><span>AI Citations</span><span>Zero-Click Search</span><span>llms.txt</span><span>RAG Optimisation</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1746286721753-fde48e5d1314?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="An AI assistant responding to a query on screen">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">AI search</span>
+            <span class="plate-number">New</span>
+            <span class="plate-label">Frontier</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About AI Optimisation</p>
+          <h2 id="about-title" class="section-title">Get found in <em>AI responses</em>.</h2>
+          <p class="lead">The way people search has changed. Instead of typing keywords into Google and scrolling through ten blue links, millions of people are now asking an AI assistant &mdash; and getting one direct answer back.</p>
+          <p>If that answer doesn't mention your brand, you are invisible to that customer. No click. No visit. No sale. The entire decision happens inside a chat box, and it happens without you &mdash; unless you are the brand the AI chooses to cite.</p>
+          <p>AI Optimisation (AIO) is the discipline of making sure you are the brand that gets chosen. It is the new SEO &mdash; and it works differently. We optimise your content, your structured data, your entity presence and your authority so that when someone asks an AI a question relevant to your business, the AI cites you by name.</p>
+
+          <ul class="pillars" aria-label="What AIO covers">
+            <li>Content</li>
+            <li>Structured Data</li>
+            <li>Entity SEO</li>
+            <li>Authority</li>
+            <li>Monitoring</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the AIO team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE NUMBERS ============ -->
+    <section class="section divisions" id="numbers" aria-labelledby="numbers-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> The Numbers</p>
+          <h2 id="numbers-title" class="section-title">AI search is growing <em>faster</em> than anything before it.</h2>
+          <p class="section-intro">ChatGPT went from zero to the fastest-growing consumer app in history. Google added AI Overviews to the top of billions of searches. Perplexity handles millions of queries every day. And every month, more people use AI for questions they used to send to Google.</p>
+        </header>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">800M+</span>
+            <span class="stat-label">Weekly ChatGPT users — the fastest-growing app in history</span>
+          </li>
+          <li>
+            <span class="stat-value">1B+</span>
+            <span class="stat-label">Monthly users of Google AI Overviews — now on most searches</span>
+          </li>
+          <li>
+            <span class="stat-value">100M+</span>
+            <span class="stat-label">Weekly Perplexity queries — growing month by month</span>
+          </li>
+          <li>
+            <span class="stat-value">60%</span>
+            <span class="stat-label">Of Google searches end without a click — zero-click search is the norm</span>
+          </li>
+        </ul>
+
+        <div class="text-narrow" data-reveal style="margin-top: 2.5rem;">
+          <p>Here is what that shift means for your business:</p>
+
+          <ul class="deep-list">
+            <li><strong>Traditional search is shrinking</strong> &mdash; Gartner projects a 25% drop in traditional search engine volume by 2026 as users shift to AI tools for their questions.</li>
+            <li><strong>AI answers have no page 2</strong> &mdash; in Google, being #4 still gets traffic. In an AI response, only the brands cited get seen. If the AI mentions three companies and you're not one of them, you're not on the page at all.</li>
+            <li><strong>Buyers now ask AI first</strong> &mdash; roughly 1 in 4 consumers now uses an AI assistant to research products, find services, and compare businesses before buying.</li>
+            <li><strong>AI referral traffic converts better</strong> &mdash; visitors who come to your site through an AI recommendation arrive with high intent, because they already received a "this is who you should consider" signal before clicking.</li>
+            <li><strong>AI traffic is growing 500%+ year over year</strong> &mdash; the fastest-growing referral source for websites in 2024–2025, and it is accelerating.</li>
+            <li><strong>Google AI Overviews now appear on most searches</strong> &mdash; not just some. And when they do, click-through to traditional results drops sharply. If you're not in the Overview, you don't get seen.</li>
+            <li><strong>Younger buyers have already moved</strong> &mdash; Gen Z uses TikTok and AI search as primary discovery channels. By 2027, this becomes the dominant demographic for consumer spending across all industries.</li>
+            <li><strong>Brands cited by AI get a "trust halo"</strong> &mdash; an AI recommending you carries weight. Studies show users treat an AI citation as more credible than a paid ad or even a top-3 organic listing.</li>
+            <li><strong>Competitors are already moving</strong> &mdash; the brands that get cited in AI responses first build an advantage that compounds. It is much harder to displace an established AI citation than to earn the first one.</li>
+          </ul>
+
+          <div class="callout">
+            <strong>The shift is happening now, not in five years.</strong> Every month your brand is not cited in AI responses, another competitor becomes the default answer in your category. AIO is not a future investment &mdash; it is a present one.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW AI CHOOSES ============ -->
+    <section class="section about" id="how-ai-chooses" aria-labelledby="how-ai-chooses-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> How AI Chooses What to Cite</p>
+          <h2 id="how-ai-chooses-title" class="section-title">Language models do not guess. <em>They retrieve, rank, and cite.</em></h2>
+          <p class="section-intro">To appear in an AI response, you need to understand what the AI is actually doing when it answers a question. It is not randomly picking names. It is running a retrieval and reasoning process &mdash; and you can optimise for every part of it.</p>
+        </header>
+
+        <div class="text-narrow" data-reveal>
+          <p class="lead">When someone asks ChatGPT, Gemini or Perplexity a question, the model goes through a sequence: it understands the question, searches for relevant sources, reads them, decides which ones are trustworthy, and then writes an answer that cites the sources it used. Each of those steps is something we can influence.</p>
+
+          <ul class="deep-list">
+            <li><strong>Query understanding</strong> &mdash; the AI turns the user's question into search queries and looks for pages that answer them. Your content needs to match the way people actually ask questions &mdash; not the way companies write marketing copy.</li>
+            <li><strong>Retrieval (RAG)</strong> &mdash; most AI assistants use Retrieval-Augmented Generation: they pull relevant pages from a search index, read them, and generate an answer from what they found. If your site is not indexed, not crawled, or not retrievable, you cannot be cited. Ever.</li>
+            <li><strong>Relevance ranking</strong> &mdash; the model scores candidate pages for relevance to the query. Clear, focused, well-structured content scores higher than vague, keyword-stuffed pages.</li>
+            <li><strong>Trust &amp; authority signals</strong> &mdash; the model looks for evidence that the source is credible: expert authorship, citations, reputation, mentions across the web, and structured data confirming who the entity is.</li>
+            <li><strong>Entity recognition</strong> &mdash; the model needs to know who you are, not just what words are on your page. Schema markup, Wikipedia presence, Google Knowledge Panel and consistent brand mentions across the web all feed the model's understanding of your entity.</li>
+            <li><strong>Answer format matching</strong> &mdash; the model prefers content that directly answers the question in a clear, structured way. Content with clear headings, direct answers, FAQ sections and HowTo steps is easier for the model to extract and cite.</li>
+            <li><strong>Freshness signals</strong> &mdash; recent, updated, well-dated content is preferred for time-sensitive queries. The model wants to cite sources that are current.</li>
+            <li><strong>Multi-source confirmation</strong> &mdash; models are more likely to cite a fact when it appears across multiple independent sources. Being cited once by an authoritative source increases the chance you are cited by AI.</li>
+          </ul>
+
+          <div class="callout">
+            <strong>Key insight:</strong> AI citations are earned, not bought. You cannot pay ChatGPT to recommend you. But you can build the kind of content, entity presence, and authority signals that make AI models naturally cite you &mdash; and that is exactly what we do.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORMS ============ -->
+    <section class="section divisions" id="platforms" aria-labelledby="platforms-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> The Platforms</p>
+          <h2 id="platforms-title" class="section-title">The AI platforms <em>your customers use</em>.</h2>
+          <p class="section-intro">Each AI assistant has its own underlying search system, its own source preferences, and its own citation behaviour. We optimise for all of them.</p>
+        </header>
+
+        <ul class="platform-grid" data-reveal>
+
+          <!-- ChatGPT -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">ChatGPT</h3>
+              <span class="platform-stat">800M+ weekly users</span>
+            </div>
+            <p>OpenAI's assistant is the most used AI chat tool in the world. With live web search built in, it cites sources directly in its answers &mdash; and those citations drive real traffic.</p>
+            <ul class="platform-list">
+              <li>Live web search with citations</li>
+              <li>Bing-backed retrieval (Microsoft partnership)</li>
+              <li>Prefers clear, well-structured, authoritative sources</li>
+              <li>Cites brand names when confident in the entity</li>
+              <li>Uses schema.org data heavily</li>
+            </ul>
+            <p class="platform-best"><strong>Optimise for:</strong> clean schema, clear answers, strong entity signals, Bing indexing.</p>
+          </li>
+
+          <!-- Gemini / Google AI Overviews -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">Gemini &amp; AI Overviews</h3>
+              <span class="platform-stat">1B+ monthly</span>
+            </div>
+            <p>Google's AI answers at the top of search results and inside the Gemini app. AI Overviews now appear on most Google searches &mdash; pulling from Google's index and citing sources inline.</p>
+            <ul class="platform-list">
+              <li>Google Search index behind the scenes</li>
+              <li>AI Overviews appear above organic results</li>
+              <li>Gemini app has its own chat interface</li>
+              <li>Cites sources with a link preview</li>
+              <li>Prefers sources with E-E-A-T signals</li>
+            </ul>
+            <p class="platform-best"><strong>Optimise for:</strong> classic SEO + structured data + Google Business Profile + E-E-A-T.</p>
+          </li>
+
+          <!-- Perplexity -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">Perplexity</h3>
+              <span class="platform-stat">100M+ weekly queries</span>
+            </div>
+            <p>Perplexity is built around citations &mdash; every answer shows the sources used. If you rank in Perplexity, you get a clickable citation with high intent traffic.</p>
+            <ul class="platform-list">
+              <li>Every answer shows numbered citations</li>
+              <li>Pulls from its own index + Bing + Google</li>
+              <li>Prioritises recent, relevant, clear sources</li>
+              <li>Pro users get more detailed answers</li>
+              <li>Cites multiple sources side-by-side</li>
+            </ul>
+            <p class="platform-best"><strong>Optimise for:</strong> fresh content, direct answers, clear structure, Bing indexing.</p>
+          </li>
+
+          <!-- Claude -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">Claude</h3>
+              <span class="platform-stat">Growing fast</span>
+            </div>
+            <p>Anthropic's assistant &mdash; known for careful, nuanced answers. Claude's web search mode cites sources and is growing fast among professionals, researchers and enterprises.</p>
+            <ul class="platform-list">
+              <li>Web search built into Claude</li>
+              <li>Cites sources with inline references</li>
+              <li>Prefers well-written, nuanced content</li>
+              <li>Popular with enterprise and research users</li>
+              <li>Strong on long-form, thoughtful content</li>
+            </ul>
+            <p class="platform-best"><strong>Optimise for:</strong> depth, nuance, credibility, long-form thought leadership.</p>
+          </li>
+
+          <!-- Microsoft Copilot -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">Microsoft Copilot</h3>
+              <span class="platform-stat">Integrated across Windows &amp; Office</span>
+            </div>
+            <p>Copilot is built into Windows, Edge, Office and Bing &mdash; exposing AI search to hundreds of millions of users by default. Answers cite sources from Bing's index.</p>
+            <ul class="platform-list">
+              <li>Bing index behind the scenes</li>
+              <li>Built into Windows and Edge browsers</li>
+              <li>Integrated with Office (Word, Excel, Teams)</li>
+              <li>Cites Bing-ranked sources</li>
+              <li>Huge default-user base via Windows</li>
+            </ul>
+            <p class="platform-best"><strong>Optimise for:</strong> Bing indexing, schema, structured answers, Business Profile.</p>
+          </li>
+
+          <!-- Meta AI -->
+          <li class="platform-card">
+            <div class="platform-head">
+              <h3 class="platform-name">Meta AI</h3>
+              <span class="platform-stat">Integrated across WhatsApp, Instagram, Facebook</span>
+            </div>
+            <p>Meta's AI assistant is built into WhatsApp, Instagram, Facebook and Messenger &mdash; reaching billions of users through apps they already use every day.</p>
+            <ul class="platform-list">
+              <li>Built into WhatsApp, Instagram, Facebook, Messenger</li>
+              <li>Live web search with citations</li>
+              <li>Uses Bing and its own data sources</li>
+              <li>Rising fast in emerging markets</li>
+              <li>Especially strong in mobile-first markets</li>
+            </ul>
+            <p class="platform-best"><strong>Optimise for:</strong> Bing indexing, entity signals, social presence.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ THE METHOD ============ -->
+    <section class="section about" id="method" aria-labelledby="method-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Our AIO Method</p>
+          <h2 id="method-title" class="section-title">The six pillars of <em>AI Optimisation</em>.</h2>
+          <p class="section-intro">AI citations are earned through a combination of content, structure, entity signals and authority. Here is the exact method we use to get our clients cited.</p>
+        </header>
+
+        <div class="method-block" data-reveal>
+          <h3>01 — AI Visibility Audit</h3>
+          <p>Before we change anything, we find out where you currently stand. We run a structured audit of how your brand appears (or does not appear) across ChatGPT, Gemini, Perplexity, Claude and Copilot for a set of representative queries in your category.</p>
+          <p>We map out who currently gets cited, what the AI is saying about your category, where your competitors are winning, and what specific gaps you need to close. This baseline becomes the reference point for everything that follows.</p>
+          <ul class="method-tags">
+            <li>Baseline audit</li>
+            <li>Competitor analysis</li>
+            <li>Query mapping</li>
+            <li>Citation gaps</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>02 — Entity Foundation</h3>
+          <p>AI models do not just read words &mdash; they build up a picture of "entities": the people, brands, products and places they know. If your brand is not a strong, well-defined entity in the model's understanding, the AI will not cite you with confidence.</p>
+          <p>We strengthen your entity foundation across every signal the models look at: your website (organisation schema, sameAs links), Google Business Profile, Wikipedia (if eligible), consistent mentions across directories, and controlled brand signals across the web. This makes the model confident that "you" is a real, specific, credible thing.</p>
+          <ul class="method-tags">
+            <li>Schema.org Organization</li>
+            <li>sameAs links</li>
+            <li>Knowledge graph</li>
+            <li>Google Business Profile</li>
+            <li>Wikipedia eligibility</li>
+            <li>NAP consistency</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>03 — Structured Data &amp; Schema</h3>
+          <p>Schema markup is one of the highest-leverage AIO levers. It tells the AI exactly what your page is about, what products or services you offer, what people think of you, and how your content is organised &mdash; in a format the model can parse directly.</p>
+          <p>We add comprehensive schema across your site: Organization, LocalBusiness, Product, Service, FAQPage, HowTo, Article, Person, Review, BreadcrumbList, VideoObject, and more &mdash; tailored to your business. We also validate every schema block against Google's Rich Results Test and Schema.org to make sure it is clean and machine-readable.</p>
+          <ul class="method-tags">
+            <li>Organization</li>
+            <li>Service &amp; Product</li>
+            <li>FAQPage</li>
+            <li>HowTo</li>
+            <li>Article &amp; Author</li>
+            <li>Review</li>
+            <li>BreadcrumbList</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>04 — Content Restructuring</h3>
+          <p>Most business websites are written to sound impressive. AI models prefer content that is easy to read, easy to extract and directly answers the question. That means clear headings, concise paragraphs, direct answers at the top, and the natural-language phrasing people actually use.</p>
+          <p>We restructure your existing content &mdash; and write new content &mdash; in the format AI models prefer to cite: question-led headings, direct "the answer is" opening sentences, supporting detail below, and FAQ sections at the bottom. We also build content around the questions your customers actually ask, not just the keywords they type.</p>
+          <ul class="method-tags">
+            <li>Question-led headings</li>
+            <li>Direct answers</li>
+            <li>FAQ sections</li>
+            <li>HowTo guides</li>
+            <li>Comparison content</li>
+            <li>Long-form authority pieces</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>05 — Technical AI Readiness</h3>
+          <p>AI crawlers need to be able to reach and read your site. That means clean HTML, fast load times, an accessible sitemap, no blocking of AI bots (unless you want to), and a clean site structure that makes it easy for a crawler to understand what you offer.</p>
+          <p>We also implement <strong>llms.txt</strong> &mdash; an emerging standard that explicitly tells AI models what your site contains and which pages are most important. Plus we optimise your sitemap, robots.txt, page speed, and internal linking so that AI crawlers get the best possible view of your content.</p>
+          <ul class="method-tags">
+            <li>llms.txt</li>
+            <li>Sitemap</li>
+            <li>Robots.txt (AI bot access)</li>
+            <li>Site speed</li>
+            <li>Clean HTML</li>
+            <li>Internal linking</li>
+            <li>Crawl accessibility</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>06 — Authority Building &amp; Monitoring</h3>
+          <p>AI models trust brands that are mentioned across the wider web. Every mention, citation, backlink, PR hit, guest post, review, and social signal adds up to make the AI more confident that you are a credible answer.</p>
+          <p>We build your authority through earned media, guest content, digital PR, and directory presence. We also monitor how AI models cite you over time &mdash; running monthly citation checks across all major AI platforms so you can see your visibility grow and adjust strategy based on real results.</p>
+          <ul class="method-tags">
+            <li>Digital PR</li>
+            <li>Guest content</li>
+            <li>Backlinks</li>
+            <li>Directory presence</li>
+            <li>Reviews</li>
+            <li>Monthly citation tracking</li>
+            <li>Competitive benchmarking</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE OPTIMISE ============ -->
+    <section class="section divisions" id="deliverables" aria-labelledby="deliverables-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> What We Deliver</p>
+          <h2 id="deliverables-title" class="section-title">Everything included in <em>an AIO engagement</em>.</h2>
+          <p class="section-intro">A full AIO engagement touches every part of your digital presence that affects AI citations. Here is exactly what is included.</p>
+        </header>
+
+        <ul class="feature-grid" data-reveal>
+
+          <li class="feature-card">
+            <h3>Baseline AI Audit</h3>
+            <p>Comprehensive audit of how your brand currently appears across ChatGPT, Gemini, Perplexity, Claude and Copilot &mdash; with a clear report of gaps and opportunities.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Entity Strengthening</h3>
+            <p>Organisation schema, sameAs links, Google Business Profile optimisation, knowledge graph submissions, directory presence and entity consistency across the web.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Schema Implementation</h3>
+            <p>Full JSON-LD schema markup across your key pages &mdash; Organization, LocalBusiness, Product, Service, FAQPage, HowTo, Article, Review, Breadcrumb and more.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Content Restructuring</h3>
+            <p>Rewrite and restructure existing content in the format AI models prefer to cite &mdash; clear headings, direct answers, FAQ sections, HowTo guides.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>New AI-Ready Content</h3>
+            <p>Fresh content written around the questions your customers actually ask &mdash; designed to be cited by AI in your category.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>llms.txt &amp; Technical Setup</h3>
+            <p>Implementation of llms.txt, sitemap submission, robots.txt configuration for AI crawlers, page speed optimisation, and clean internal linking.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Authority Building</h3>
+            <p>Digital PR, guest content placements, backlinks, and mentions &mdash; strengthening the signals AI models use to judge credibility.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Citation Monitoring</h3>
+            <p>Monthly tracking of how often your brand is cited across all major AI platforms &mdash; with competitive benchmarking and trend reporting.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>AI-Ready Reporting</h3>
+            <p>Monthly report showing citations gained, queries won, competitor comparison, and the next set of actions recommended.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section about" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> How We Work</p>
+          <h2 id="process-title" class="section-title">From audit to <em>AI citations</em>.</h2>
+          <p class="section-intro">Every engagement follows the same sequence &mdash; so you know exactly what happens, in what order, and what results to expect.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Discovery &amp; AI Audit</h3>
+            <p>We start by finding out how your brand currently appears (or doesn't) across the major AI platforms. We map representative queries in your category and produce a baseline report &mdash; who gets cited now, what AI says about you, what gaps need closing.</p>
+          </li>
+          <li>
+            <h3>Strategy &amp; Roadmap</h3>
+            <p>You receive a clear AIO strategy: which queries to target, which content to restructure, what schema to implement, what authority work is needed, and what results to expect over 3, 6 and 12 months.</p>
+          </li>
+          <li>
+            <h3>Entity &amp; Schema Implementation</h3>
+            <p>We strengthen your entity foundation &mdash; organisation schema, sameAs links, Google Business Profile, directory presence &mdash; and implement structured data across your key pages.</p>
+          </li>
+          <li>
+            <h3>Content Restructuring &amp; Creation</h3>
+            <p>We rewrite existing content in the format AI prefers to cite, and write new content around the questions your customers ask. Every page optimised for extraction, clarity, and direct answers.</p>
+          </li>
+          <li>
+            <h3>Technical &amp; Authority Work</h3>
+            <p>llms.txt, sitemap, robots.txt, page speed, internal linking &mdash; plus digital PR, guest content, backlinks and mentions to strengthen the authority signals AI models trust.</p>
+          </li>
+          <li>
+            <h3>Monitor &amp; Iterate</h3>
+            <p>Monthly citation tracking across all major AI platforms. We measure which queries you now win, which competitors you've overtaken, and where to push next. Then we do it again &mdash; better.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section divisions" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> Why AM Marketing</p>
+          <h2 id="why-title" class="section-title">What makes our AIO <em>different</em>.</h2>
+          <p class="section-intro">AI optimisation is new. Most agencies don't really know how to do it. Here is what we bring to the table.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>Genuine AIO Expertise</h3>
+            <p>AI search is new &mdash; and most agencies are still figuring it out. We have invested heavily in understanding exactly how LLMs retrieve, rank and cite sources, and we apply that knowledge to every engagement.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Full-Stack Digital Capability</h3>
+            <p>AIO is not a single fix &mdash; it's the combination of content, schema, entity, technical and authority work. We do all of it under one roof, with one team, one invoice, one point of contact.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Real Measurement, Real Reporting</h3>
+            <p>We do not just tell you we got you cited &mdash; we show you. Monthly reports with actual AI citation data across ChatGPT, Gemini, Perplexity, Claude and Copilot, with before-and-after comparisons.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Compounding Results</h3>
+            <p>Unlike paid ads, which stop the moment you stop paying, AI citations compound. Once you are the cited source in a category, displacing you becomes harder and harder for competitors &mdash; your advantage grows over time.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>SEO + AIO Together</h3>
+            <p>AIO is not a replacement for SEO &mdash; it is an extension of it. The same fundamentals (schema, authority, content quality) feed both. We optimise for both together, so you win in Google and in AI simultaneously.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>No Shortcuts, No Black Hat</h3>
+            <p>AI models are getting smarter about spam and manipulation. We do not use tricks or shortcuts &mdash; we do the real work: entity building, real content, real authority. It is slower, but it actually works and it lasts.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to get found in AI?</h2>
+          <p>Tell us about your business &mdash; your category, your customers, your goals. We will run a free AI visibility check and show you exactly where you stand.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Start AIO</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">09</span> Start AIO</p>
+          <h2 id="contact-title" class="section-title">Let's Get You Cited in AI.</h2>
+          <p class="lead">Send us your business details and we will run a free AI visibility check &mdash; showing you where you currently stand and what it will take to get cited by ChatGPT, Gemini and Perplexity.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Enquiry Type</dt>
+              <dd>Select the relevant enquiry type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Marketing — AI Optimisation">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Free AI Visibility Check">Free AI Visibility Check</option>
+                  <option value="Full AIO Engagement">Full AIO Engagement</option>
+                  <option value="AI Audit Only">AI Audit Only</option>
+                  <option value="Schema Implementation">Schema Implementation</option>
+                  <option value="Content Restructuring">Content Restructuring</option>
+                  <option value="Entity Building">Entity Building</option>
+                  <option value="llms.txt Setup">llms.txt Setup</option>
+                  <option value="AI Citation Monitoring">AI Citation Monitoring</option>
+                  <option value="ChatGPT Optimisation">ChatGPT Optimisation</option>
+                  <option value="Gemini / AI Overviews Optimisation">Gemini / AI Overviews Optimisation</option>
+                  <option value="Perplexity Optimisation">Perplexity Optimisation</option>
+                  <option value="Claude Optimisation">Claude Optimisation</option>
+                  <option value="Copilot Optimisation">Copilot Optimisation</option>
+                  <option value="General AIO Enquiry">General AIO Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about your business, your industry, and what you're trying to achieve in AI search" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Marketing AIO team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Marketing — home">
+            <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Marketing</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Marketing builds websites, runs social media, delivers SEO and AI optimisation, and connects brands with a ready pool of influencers and affiliate partners. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">AI Optimisation</h3>
+          <ul>
+            <li><a href="#about">About AIO</a></li>
+            <li><a href="#numbers">The Numbers</a></li>
+            <li><a href="#how-ai-chooses">How AI Chooses</a></li>
+            <li><a href="#platforms">Platforms</a></li>
+            <li><a href="#method">Our Method</a></li>
+            <li><a href="#deliverables">What We Deliver</a></li>
+            <li><a href="#contact">Start AIO</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">AM Marketing</h3>
+          <ul>
+            <li><a href="/">Marketing Home</a></li>
+            <li><a href="/website-design-development">Website Design &amp; Development</a></li>
+            <li><a href="/social-media-marketing">Social Media Marketing</a></li>
+            <li><a href="/ai-optimisation">AI Optimisation (AIO)</a></li>
+            <li><a href="/#services">All Services</a></li>
+            <li><a href="/#network">The Influence Network</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
