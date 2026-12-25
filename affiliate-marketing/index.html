@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Affiliate Marketing | Build Your Own Salesforce — Commission-Based | AM Marketing</title>
+  <meta name="description" content="Affiliate marketing from AM Marketing — we build and manage affiliate programmes that turn your customers, creators and partners into a salesforce. Commission-based, measurable, yours to grow. Full admin portals and partner portals included.">
+  <link rel="canonical" href="https://marketing.am-internationalgroup.com/affiliate-marketing">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Marketing">
+  <meta property="og:title" content="Affiliate Marketing | Build Your Own Salesforce">
+  <meta property="og:description" content="We build and manage affiliate programmes that turn your customers, creators and partners into a salesforce — commission-based, measurable and yours to grow.">
+  <meta property="og:url" content="https://marketing.am-internationalgroup.com/affiliate-marketing">
+  <meta property="og:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+  <meta property="og:image:alt" content="AM Marketing logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Affiliate Marketing | AM Marketing">
+  <meta name="twitter:description" content="Build and manage affiliate programmes — commission-based, measurable, yours to grow.">
+  <meta name="twitter:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/marketing-logo.webp">
+  <link rel="apple-touch-icon" href="/marketing-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ AFFILIATE MARKETING PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Narrow text-only sections */
+    .text-narrow {
+      max-width: 52rem;
+      margin: 0;
+    }
+    .text-narrow > p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.1em;
+    }
+    .text-narrow > p.lead {
+      color: var(--text);
+      font-size: clamp(1.15rem, 1.6vw, 1.3rem);
+      font-weight: 300;
+    }
+
+    /* Two-column text blocks */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 3.5rem;
+      margin-top: 2.5rem;
+    }
+    .two-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+    }
+    .two-col p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0 0 1rem;
+    }
+
+    /* Deep list */
+    .deep-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Portal cards grid */
+    .portal-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .portal-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .portal-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .portal-label {
+      display: inline-block;
+      margin-bottom: 0.8rem;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--burgundy);
+      color: var(--silver-light);
+      border-radius: 2px;
+    }
+    .portal-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.15;
+      margin: 0 0 0.5rem;
+      color: var(--silver-light);
+    }
+    .portal-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 1.2rem;
+      line-height: 1.55;
+    }
+    .portal-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+    .portal-list li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .portal-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+
+    /* Step list */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Feature cards */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Stats strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Value cards */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Method blocks */
+    .method-block {
+      margin-top: 1.5rem;
+      padding: 1.6rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+    }
+    .method-block h3 {
+      font-family: var(--font-display);
+      font-size: 1.3rem;
+      line-height: 1.15;
+      margin: 0 0 0.7rem;
+      color: var(--silver-light);
+    }
+    .method-block p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0 0 0.9rem;
+    }
+    .method-block p:last-child { margin-bottom: 0; }
+    .method-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin: 0.9rem 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .method-tags li {
+      padding: 0.3rem 0.7rem;
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--silver);
+      border: 1px solid var(--line);
+      border-radius: 2px;
+    }
+
+    /* Partner-type grid */
+    .partner-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .partner-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .partner-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .partner-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.45rem;
+      line-height: 1.15;
+      margin: 0 0 0.5rem;
+      color: var(--silver-light);
+    }
+    .partner-card > p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .portal-grid { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .value-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .partner-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 720px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1647964186309-e2645b1e3009?q=80&w=687&auto=format&fit=crop"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Affiliate Marketing",
+    "serviceType": "Affiliate Marketing Management",
+    "url": "https://marketing.am-internationalgroup.com/affiliate-marketing",
+    "description": "We build and manage affiliate programmes that turn your customers, creators and partners into a salesforce — commission-based, measurable and yours to grow. Includes affiliate link tracking, admin portals and partner portals.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Marketing",
+      "url": "https://marketing.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide"
+  }
+  </script>
+</head>
+<body class="has-hero marketing-page affiliate-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Marketing — home">
+        <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Marketing</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Marketing Home</a></li>
+          <li><a class="nav-link is-active" href="/affiliate-marketing" aria-current="page">Affiliates</a></li>
+          <li><a class="nav-link" href="/#services">All Services</a></li>
+          <li><a class="nav-link" href="/#network">Network</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1647964186309-e2645b1e3009?q=80&w=687&auto=format&fit=crop"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Marketing &middot; Affiliate Marketing</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Turn Customers</span>
+            <span class="line line-accent">Into a Salesforce.</span>
+            <span class="line">Commission-Based. Yours to Grow.</span>
+          </h1>
+          <p class="hero-lead">We build and manage affiliate programmes that turn your customers, creators and partners into a salesforce &mdash; commission-based, measurable and yours to grow. Full admin portal, partner portal, and tracking built in.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Start a Programme</a>
+            <a class="btn btn-outline" href="#how-it-works">How It Works</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/marketing-logo.webp" width="720" height="851" alt="AM Marketing logo">
+          </div>
+          <figcaption>Links &middot; Portals &middot; Growth</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Affiliate Links</span><span>Tracking</span><span>Commission</span><span>Partner Portal</span><span>Admin Portal</span><span>Cookie Tracking</span><span>Unique Codes</span><span>Payouts</span><span>Recruitment</span><span>Reporting</span><span>Creators</span><span>Customers</span><span>Partners</span><span>Influencers</span>
+        <span>Affiliate Links</span><span>Tracking</span><span>Commission</span><span>Partner Portal</span><span>Admin Portal</span><span>Cookie Tracking</span><span>Unique Codes</span><span>Payouts</span><span>Recruitment</span><span>Reporting</span><span>Creators</span><span>Customers</span><span>Partners</span><span>Influencers</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1688712645033-38bc029d8d44?q=80&w=1332&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Creating affiliate links and growing customers through partnerships">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Links &amp; portals</span>
+            <span class="plate-number">∞</span>
+            <span class="plate-label">Yours to grow</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Affiliate Marketing</p>
+          <h2 id="about-title" class="section-title">Create affiliate links. <em>Get more customers.</em></h2>
+          <p class="lead">Affiliate marketing is simple to explain: you pay a commission when someone else sends you a customer. No commission, no cost. When it works, you get sales you would never have had otherwise &mdash; and you only pay for results.</p>
+          <p>Instead of spending money on ads that might not convert, you build a network of people and businesses who promote your product for you. Bloggers, YouTubers, newsletters, comparison sites, customers, partners &mdash; anyone with an audience can become an affiliate.</p>
+          <p>We build the entire system for you: unique tracking links for every affiliate, a partner portal where affiliates manage their own account, an admin portal where you manage the whole programme, and full reporting so you see exactly what each affiliate delivered. Yours to grow, forever.</p>
+
+          <ul class="pillars" aria-label="What we build">
+            <li>Affiliate links</li>
+            <li>Tracking</li>
+            <li>Portals</li>
+            <li>Payouts</li>
+            <li>Reporting</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the affiliate team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE NUMBERS ============ -->
+    <section class="section divisions" id="numbers" aria-labelledby="numbers-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> The Numbers</p>
+          <h2 id="numbers-title" class="section-title">Why affiliate marketing <em>works</em>.</h2>
+          <p class="section-intro">Affiliate marketing is one of the oldest forms of online marketing — and it is still one of the highest-ROI. Here are the numbers that make the case.</p>
+        </header>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">$17B+</span>
+            <span class="stat-label">Global affiliate marketing industry value — growing every year</span>
+          </li>
+          <li>
+            <span class="stat-value">16%</span>
+            <span class="stat-label">Of all US e-commerce orders come through affiliate marketing</span>
+          </li>
+          <li>
+            <span class="stat-value">80%</span>
+            <span class="stat-label">Of brands run an affiliate programme — and most see it as a top channel</span>
+          </li>
+          <li>
+            <span class="stat-value">$6.50</span>
+            <span class="stat-label">Returned for every $1 spent on affiliate marketing — average ROI</span>
+          </li>
+        </ul>
+
+        <div class="text-narrow" data-reveal style="margin-top: 2.5rem;">
+          <p class="lead">Affiliate marketing works because the incentives are perfectly aligned. You only pay when you get a sale. Your affiliates only get paid when they deliver. Nobody loses.</p>
+
+          <ul class="deep-list">
+            <li><strong>Pay for performance</strong> &mdash; unlike ads, you do not pay upfront. You pay a commission only when a sale actually happens. If nothing sells, you lose nothing.</li>
+            <li><strong>No upfront cost</strong> &mdash; traditional advertising costs money before you know if it works. Affiliate marketing costs nothing until revenue is generated.</li>
+            <li><strong>Scalable without limit</strong> &mdash; your affiliates do the promoting. You can have 10 affiliates or 10,000. The more people promoting you, the more sales you get, and the cost scales with the results.</li>
+            <li><strong>Trusted recommendations</strong> &mdash; people trust recommendations from people they follow more than ads. An affiliate's promotion feels like advice, not marketing.</li>
+            <li><strong>Higher conversion rates</strong> &mdash; affiliate traffic converts better than cold ads because the affiliate has already warmed the visitor up. By the time they click, they are ready to buy.</li>
+            <li><strong>Content and SEO benefits</strong> &mdash; affiliates write about your product on their own sites, giving you reviews, comparisons, tutorials, and backlinks &mdash; all of which feed directly into your SEO and AIO.</li>
+            <li><strong>Long-tail reach</strong> &mdash; affiliates reach audiences you could never target with ads: niche blogs, small newsletters, specific communities, regional sites, specialist reviewers.</li>
+            <li><strong>Passive once built</strong> &mdash; once you have affiliates producing sales, the programme runs itself. Ongoing commissions only go to affiliates who actually deliver.</li>
+            <li><strong>Measurable down to the penny</strong> &mdash; every sale is tracked to the affiliate that made it. You know exactly which affiliate produced which revenue, and what the ROI of every single one is.</li>
+            <li><strong>Compounds over time</strong> &mdash; the more affiliates you have, and the better they perform, the more sales your programme generates. Growth is exponential rather than linear.</li>
+            <li><strong>Works for any size of business</strong> &mdash; from a one-person shop to a global brand. You set the commission rate, and you scale up as the programme grows.</li>
+            <li><strong>No platform fees</strong> &mdash; unlike selling through an affiliate network that takes a cut of every sale, your own programme keeps 100% of the revenue (minus the affiliate's commission).</li>
+          </ul>
+
+          <div class="callout">
+            <strong>The bottom line:</strong> affiliate marketing puts your growth in the hands of people who want to see you succeed — because they get paid when you do. It is the definition of aligned incentives.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section about" id="how-it-works" aria-labelledby="how-it-works-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> How Affiliate Marketing Works</p>
+          <h2 id="how-it-works-title" class="section-title">The whole model in <em>six steps</em>.</h2>
+          <p class="section-intro">Affiliate marketing sounds complex. It is not. Here is exactly how it works, from the affiliate joining to the commission being paid.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>An Affiliate Joins Your Programme</h3>
+            <p>Someone discovers your affiliate programme &mdash; a blogger, a creator, a customer, a partner. They sign up through your programme portal, agree the terms, and are approved. We handle the whole onboarding.</p>
+          </li>
+          <li>
+            <h3>They Get a Unique Tracking Link</h3>
+            <p>Every affiliate receives their own unique tracking link (plus optional promo codes, QR codes, or coupon codes). The system knows that this link belongs to this affiliate &mdash; and any sale through this link will be attributed to them.</p>
+          </li>
+          <li>
+            <h3>They Share the Link With Their Audience</h3>
+            <p>The affiliate promotes your product on their blog, social media, YouTube, newsletter, or anywhere they have an audience. They use their unique link or code. The reader clicks, visits your site, and is now tagged as being referred by that affiliate.</p>
+          </li>
+          <li>
+            <h3>Someone Buys (or Signs Up)</h3>
+            <p>The referred visitor makes a purchase. Your tracking system identifies that the sale originated from the affiliate's link &mdash; and attributes the sale to that affiliate.</p>
+          </li>
+          <li>
+            <h3>The Affiliate Earns a Commission</h3>
+            <p>Based on the commission structure you set (percentage of sale, fixed fee, or tiered), the affiliate earns a commission. The commission is recorded in their partner portal and tracked until payout.</p>
+          </li>
+          <li>
+            <h3>You Review, Approve, and Pay Out</h3>
+            <p>In your admin portal, you see every sale, every affiliate, and every commission &mdash; in real time. Approve payouts, review performance, and understand exactly where your revenue is coming from.</p>
+          </li>
+        </ol>
+
+        <div class="callout" data-reveal>
+          <strong>The beauty of it:</strong> you are only ever paying a percentage of revenue you have already received. If a sale does not happen, no commission is owed. There is no risk, no waste, and no fixed cost &mdash; only a share of the money you have already earned.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE BUILD ============ -->
+    <section class="section divisions" id="what-we-build" aria-labelledby="what-we-build-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> What We Build</p>
+          <h2 id="what-we-build-title" class="section-title">The entire system, <em>built for you</em>.</h2>
+          <p class="section-intro">We do not just send you a spreadsheet and wish you luck. We build the full platform — links, tracking, portals, payout system, reporting — so the programme runs properly from day one.</p>
+        </header>
+
+        <ul class="portal-grid" data-reveal>
+
+          <!-- Affiliate Links -->
+          <li class="portal-card">
+            <span class="portal-label">Links</span>
+            <h3>Affiliate Links &amp; Tracking</h3>
+            <p>Every affiliate gets their own unique tracking link — plus optional promo codes, coupon codes, and QR codes. Clicks and sales are tracked with cookie and fingerprint-based attribution.</p>
+            <ul class="portal-list">
+              <li>Unique tracking links per affiliate</li>
+              <li>Custom promo codes per affiliate</li>
+              <li>QR codes for offline and print</li>
+              <li>Cookie-based and server-side tracking</li>
+              <li>Cross-device attribution</li>
+              <li>Click and conversion tracking</li>
+              <li>Attribution window configuration</li>
+              <li>Fraud detection and prevention</li>
+            </ul>
+          </li>
+
+          <!-- Admin Portal -->
+          <li class="portal-card">
+            <span class="portal-label">Admin</span>
+            <h3>Admin Portal</h3>
+            <p>Your command centre for the entire programme. See every affiliate, every sale, every commission — in real time. Manage payouts, approve affiliates, and understand your programme completely.</p>
+            <ul class="portal-list">
+              <li>Real-time dashboard — sales, commissions, affiliates</li>
+              <li>Manage affiliate applications (approve, reject, suspend)</li>
+              <li>Set commission structure — flat %, tiered, per-product</li>
+              <li>Manage payouts — bulk approve, bulk pay</li>
+              <li>View click and conversion reports</li>
+              <li>Export reports to CSV / Excel</li>
+              <li>Create tracking links and promo codes</li>
+              <li>Fraud detection dashboard</li>
+              <li>Set cookie duration, payout thresholds, and terms</li>
+            </ul>
+          </li>
+
+          <!-- Partner Portal -->
+          <li class="portal-card">
+            <span class="portal-label">Partner</span>
+            <h3>Partner Portal</h3>
+            <p>Every affiliate gets their own login. They can see their stats, their clicks, their sales, their commissions, their payouts, and their payment history — any time, without asking you.</p>
+            <ul class="portal-list">
+              <li>Personal dashboard with their own stats</li>
+              <li>Generate their own tracking links</li>
+              <li>View clicks, conversions, and commission</li>
+              <li>See approved and pending commissions</li>
+              <li>Request a payout and see payment history</li>
+              <li>Access marketing materials (banners, images, logos)</li>
+              <li>Download reports of their own performance</li>
+              <li>Update their payment details (bank, PayPal, etc.)</li>
+              <li>Referral link and QR code generator</li>
+            </ul>
+          </li>
+
+          <!-- Commission System -->
+          <li class="portal-card">
+            <span class="portal-label">Commission</span>
+            <h3>Commission &amp; Payout System</h3>
+            <p>A complete commission engine that tracks every sale, calculates every affiliate's commission, and manages payout approval and payment. Clear, accurate, automated.</p>
+            <ul class="portal-list">
+              <li>Flat % commission per sale</li>
+              <li>Tiered commissions — higher volume, higher rate</li>
+              <li>Per-product commission rates</li>
+              <li>Fixed fee per sale / per lead</li>
+              <li>First-click vs last-click attribution options</li>
+              <li>Auto-approval or manual-approval payouts</li>
+              <li>Payout methods — bank transfer, PayPal, Stripe</li>
+              <li>Invoicing and tax handling</li>
+              <li>Dispute and chargeback management</li>
+            </ul>
+          </li>
+
+          <!-- Reporting -->
+          <li class="portal-card">
+            <span class="portal-label">Reporting</span>
+            <h3>Reporting &amp; Analytics</h3>
+            <p>See exactly what your programme is doing. Which affiliates are producing, which are not, which channels convert best, and what the ROI of every single affiliate is.</p>
+            <ul class="portal-list">
+              <li>Revenue by affiliate — sorted and filterable</li>
+              <li>Revenue by channel (blog, social, email, etc.)</li>
+              <li>Top performers and bottom performers</li>
+              <li>Conversion rate per affiliate</li>
+              <li>ROI per affiliate — revenue vs commission paid</li>
+              <li>Time-based trends — daily, weekly, monthly</li>
+              <li>Cohort analysis — how affiliates perform over time</li>
+              <li>Exportable reports for management</li>
+            </ul>
+          </li>
+
+          <!-- Recruitment -->
+          <li class="portal-card">
+            <span class="portal-label">Growth</span>
+            <h3>Affiliate Recruitment</h3>
+            <p>An empty programme makes nothing. We help you recruit new affiliates — and we can bring in our own pool of creators, bloggers, and partners to get your programme moving fast.</p>
+            <ul class="portal-list">
+              <li>Recruitment landing page and signup flow</li>
+              <li>Automated affiliate welcome email sequence</li>
+              <li>Access to our creator and partner pool</li>
+              <li>Outreach and onboarding support</li>
+              <li>Marketing materials library (banners, ad copy, assets)</li>
+              <li>Recruitment incentives and bonus structures</li>
+              <li>Affiliate competition and tiered rewards</li>
+            </ul>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Built for you, owned by you.</strong> Unlike joining a third-party affiliate network (where they take a cut and own the relationship), we build the programme on your platform — your domain, your affiliates, your data. You own it forever.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHO CAN BE AN AFFILIATE ============ -->
+    <section class="section about" id="who" aria-labelledby="who-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Who Can Be an Affiliate</p>
+          <h2 id="who-title" class="section-title">Your customers. Your partners. <em>Anyone with an audience.</em></h2>
+          <p class="section-intro">Affiliate marketing is not just for influencers. Anyone who can bring you customers can be an affiliate. Here are the most common affiliate types and what makes each one valuable.</p>
+        </header>
+
+        <ul class="partner-grid" data-reveal>
+
+          <li class="partner-card">
+            <h3>Your Customers</h3>
+            <p>Your happiest customers are often your best affiliates. Give them a referral code and a commission, and they will tell their friends, family, and followers about you. Organic, authentic recommendations from people who actually use your product.</p>
+          </li>
+
+          <li class="partner-card">
+            <h3>Bloggers &amp; Writers</h3>
+            <p>Bloggers in your niche — review sites, comparison blogs, how-to guides, lifestyle blogs. They write about your product, link to you, and earn a commission on every sale. Great for SEO and long-term traffic.</p>
+          </li>
+
+          <li class="partner-card">
+            <h3>YouTubers &amp; Creators</h3>
+            <p>YouTubers, TikTok creators, and Instagram influencers who talk about your product in videos, reels, or stories. They link to you with their unique tracking link, and earn a commission on every sale.</p>
+          </li>
+
+          <li class="partner-card">
+            <h3>Newsletter Writers</h3>
+            <p>Newsletter authors with engaged subscriber lists — a trusted recommendation inside a newsletter converts very well. Perfect for high-value products or subscription services.</p>
+          </li>
+
+          <li class="partner-card">
+            <h3>Comparison Sites</h3>
+            <p>Review sites, "best of" blogs, and comparison platforms that list your product alongside competitors. These affiliates drive very high-intent traffic — people who are ready to buy.</p>
+          </li>
+
+          <li class="partner-card">
+            <h3>Complementary Brands</h3>
+            <p>Businesses that sell a related but non-competing product to the same audience. Bundles, cross-promotions, and mutual referrals work well — you each benefit from the other's customer base.</p>
+          </li>
+
+          <li class="partner-card">
+            <h3>Communities &amp; Forums</h3>
+            <p>Moderators and owners of communities, forums, Discord servers, and Facebook groups — if their members are your customers, a well-placed affiliate link can drive steady, high-intent traffic.</p>
+          </li>
+
+          <li class="partner-card">
+            <h3>Deal &amp; Coupon Sites</h3>
+            <p>Coupon sites, voucher platforms, and deal-of-the-day sites. They reach a very different audience — people specifically looking for discounts — and convert well when the discount is real.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE MANAGE IT ============ -->
+    <section class="section divisions" id="how-we-manage" aria-labelledby="how-we-manage-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> How We Manage the Programme</p>
+          <h2 id="how-we-manage-title" class="section-title">We run the whole thing, <em>end to end</em>.</h2>
+          <p class="section-intro">Setting up the technology is one thing. Actually managing a programme — recruiting affiliates, keeping them active, handling issues, paying out correctly — is the work that makes it succeed. We do all of it.</p>
+        </header>
+
+        <div class="method-block" data-reveal>
+          <h3>01 — Programme Setup</h3>
+          <p>We start by setting up the entire programme infrastructure: tracking link generation, admin portal, partner portal, commission structure, payout system, and reporting. Everything is configured to your business, your products, and your margins.</p>
+          <p>You do not need to hire developers, buy expensive software, or learn complicated tools. We build it — on your domain — and hand you the keys.</p>
+          <ul class="method-tags">
+            <li>Tracking setup</li>
+            <li>Portal configuration</li>
+            <li>Commission structure</li>
+            <li>Payout methods</li>
+            <li>Reporting dashboard</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>02 — Affiliate Recruitment</h3>
+          <p>An empty programme makes nothing. We recruit affiliates actively — targeting bloggers, creators, newsletters, comparison sites, and customers in your niche. We write the outreach, manage the replies, and onboard the ones that fit.</p>
+          <p>Alongside active recruitment, we set up your signup landing page, welcome email sequence, and marketing materials library — so new affiliates self-onboard cleanly and start promoting quickly.</p>
+          <ul class="method-tags">
+            <li>Recruitment outreach</li>
+            <li>Affiliate onboarding</li>
+            <li>Welcome emails</li>
+            <li>Marketing materials</li>
+            <li>Partner pool access</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>03 — Commission Management</h3>
+          <p>Every sale is tracked, every commission calculated, and every payout managed. We handle the day-to-day running of commissions: approving sales, resolving disputes, managing chargebacks, and processing payouts accurately and on time.</p>
+          <p>You approve — or we can run the whole process on your behalf with your sign-off. Either way, affiliates get paid properly, and you stay in control of the numbers.</p>
+          <ul class="method-tags">
+            <li>Sale approval</li>
+            <li>Dispute resolution</li>
+            <li>Chargeback handling</li>
+            <li>Payout processing</li>
+            <li>Tax handling</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>04 — Affiliate Engagement</h3>
+          <p>Most affiliate programmes fail because the affiliates go dormant. We keep them engaged: monthly newsletters with new products, exclusive commissions, and programme updates; seasonal promotions; contests with prizes for the top performers; and personal outreach to the highest-value affiliates.</p>
+          <p>Active affiliates produce revenue. Dormant affiliates produce nothing. We make sure yours stay active.</p>
+          <ul class="method-tags">
+            <li>Newsletters</li>
+            <li>Promotions</li>
+            <li>Competitions</li>
+            <li>Tier upgrades</li>
+            <li>Personal outreach</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>05 — Fraud &amp; Quality Control</h3>
+          <p>Affiliate fraud is real: cookie stuffing, fake clicks, self-referrals, coupon hijacking. We monitor all activity and flag anything suspicious — so you are not paying commission on sales you would have made anyway, or on fake traffic.</p>
+          <p>We also monitor affiliate content quality. If an affiliate is putting your brand in a bad light — on a scam site, using spammy SEO tactics, or making false claims — we take action. Brand safety is not optional.</p>
+          <ul class="method-tags">
+            <li>Fraud detection</li>
+            <li>Click quality monitoring</li>
+            <li>Brand safety checks</li>
+            <li>Self-referral blocking</li>
+            <li>Cookie stuffing prevention</li>
+          </ul>
+        </div>
+
+        <div class="method-block" data-reveal>
+          <h3>06 — Reporting &amp; Optimisation</h3>
+          <p>Monthly reports showing exactly what your programme is doing: which affiliates are producing, which are not, which channels convert best, and what your overall programme ROI is. Then we recommend what to do next — recruit more affiliates from the channels that work, drop the ones that do not, adjust commissions, tweak the programme structure.</p>
+          <p>Every month, your programme gets slightly better than the month before. That is what compounding growth looks like.</p>
+          <ul class="method-tags">
+            <li>Monthly reports</li>
+            <li>ROI tracking</li>
+            <li>Channel analysis</li>
+            <li>Recommendations</li>
+            <li>Continuous improvement</li>
+          </ul>
+        </div>
+
+        <div class="callout" data-reveal>
+          <strong>What if I want to run it myself?</strong> Some businesses do. We can build the entire system — links, tracking, portals, payouts — and hand it over with training and documentation. Then you run it. We can stay involved for support, or step back completely. Your call.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DELIVER ============ -->
+    <section class="section about" id="deliverables" aria-labelledby="deliverables-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> What We Deliver</p>
+          <h2 id="deliverables-title" class="section-title">Everything included in <em>an affiliate engagement</em>.</h2>
+          <p class="section-intro">A full affiliate marketing engagement covers the technology, the recruitment, the management, and the reporting. Here is exactly what is included.</p>
+        </header>
+
+        <ul class="feature-grid" data-reveal>
+
+          <li class="feature-card">
+            <h3>Affiliate Programme Setup</h3>
+            <p>Full programme setup on your domain — tracking system, admin portal, partner portal, commission structure, payout method, and reporting dashboard. Built for you, owned by you.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Affiliate Tracking Links</h3>
+            <p>Unique tracking links for every affiliate, plus promo codes, QR codes, and coupon codes. Cookie-based and server-side tracking, cross-device attribution.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Partner Portal</h3>
+            <p>Each affiliate gets their own login. Their stats, their links, their commissions, their payouts, their marketing materials — all self-service, so they never need to email you.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Admin Portal</h3>
+            <p>Your command centre. Manage affiliates, approve payouts, view real-time stats, set commission rates, and understand your entire programme in one dashboard.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Commission System</h3>
+            <p>Flat, tiered, or per-product commissions. First-click or last-click attribution. Auto or manual payouts. Bank, PayPal, or Stripe. Fully configurable.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Payout Management</h3>
+            <p>We handle payouts end-to-end — approving sales, resolving disputes, managing chargebacks, processing payments. Affiliates get paid accurately and on time.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Affiliate Recruitment</h3>
+            <p>We recruit affiliates actively — bloggers, creators, newsletters, comparison sites, and customers. Signup landing page, welcome email sequence, and marketing materials included.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Fraud Monitoring</h3>
+            <p>Continuous monitoring for cookie stuffing, fake clicks, self-referrals, and other fraud. Brand safety checks on affiliates. You only pay commission on real, legitimate sales.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Monthly Reporting</h3>
+            <p>Monthly reports showing revenue by affiliate, by channel, by time period. ROI per affiliate. Recommendations for what to do next. Full transparency on your programme.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section divisions" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> How We Work</p>
+          <h2 id="process-title" class="section-title">From setup to <em>sales</em>.</h2>
+          <p class="section-intro">Every affiliate engagement follows the same sequence — so you know exactly what happens, in what order, and what results to expect.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Discovery &amp; Programme Design</h3>
+            <p>We start by understanding your business, your products, your margins, and your goals. Then we design the programme: commission structure, payout terms, attribution model, and the types of affiliates we will target.</p>
+          </li>
+          <li>
+            <h3>Platform Setup</h3>
+            <p>We build the entire system: tracking links, admin portal, partner portal, payout system, reporting dashboard, marketing materials library. Everything on your domain, yours to keep.</p>
+          </li>
+          <li>
+            <h3>Recruitment &amp; Onboarding</h3>
+            <p>We recruit affiliates actively — targeting the right creators, bloggers, and partners in your niche. New affiliates are onboarded cleanly through the signup flow, and get their links, promo codes, and materials automatically.</p>
+          </li>
+          <li>
+            <h3>Programme Launch</h3>
+            <p>The programme goes live. Existing affiliates start promoting, and we monitor all activity. Commissions are tracked, sales are attributed, and the reporting starts collecting data from day one.</p>
+          </li>
+          <li>
+            <h3>Active Management</h3>
+            <p>We keep affiliates engaged: newsletters, promotions, contests, personal outreach to top performers. We monitor for fraud, approve sales, process payouts, and handle any disputes. You do not have to manage any of it.</p>
+          </li>
+          <li>
+            <h3>Reporting &amp; Optimisation</h3>
+            <p>Monthly reports show exactly what your programme is producing: top performers, best channels, ROI per affiliate. We recommend what to do next — recruit more from the best channels, adjust commissions, tweak programme structure. Then we do it again, better.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section about" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">09</span> Why AM Marketing</p>
+          <h2 id="why-title" class="section-title">What makes our affiliate programmes <em>different</em>.</h2>
+          <p class="section-intro">Six reasons brands choose us to build and manage their affiliate programme &mdash; and stay with us as it grows.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>You Own Everything</h3>
+            <p>Not a third-party network. We build your programme on your platform, on your domain, with your data. You own the system, the affiliates, and the relationships. No platform fees, no lock-in.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Full-Stack Capability</h3>
+            <p>Tracking links, admin portal, partner portal, commission system, payout processing, fraud monitoring, reporting &mdash; all built and managed by one team. No stitching together five separate vendors.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>We Handle the Whole Thing</h3>
+            <p>Recruitment, onboarding, engagement, fraud control, payout management, reporting &mdash; we do all of it. You do not have to send a single email or approve a single sale unless you want to.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Connected to Our Wider Pool</h3>
+            <p>We are the same AM Marketing that runs the Influence Network &mdash; so we can plug our existing pool of 1,000+ creators and partners into your affiliate programme from day one.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Real, Honest Reporting</h3>
+            <p>Full transparency on revenue, commissions, ROI per affiliate, and what is working. No vanity metrics, no fluff. You always know exactly what the programme is doing.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Integrated With Everything Else</h3>
+            <p>Affiliate marketing works best alongside influencer, SEO, AIO, and social media. We run all of them under one roof &mdash; so all your channels feed into each other, instead of fighting against each other.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to build your affiliate programme?</h2>
+          <p>Tell us about your business, your products, and your goals. We will come back with a programme design, commission structure, and a plan to launch.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Start a Programme</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">10</span> Start a Programme</p>
+          <h2 id="contact-title" class="section-title">Let's Build Your Affiliate Programme.</h2>
+          <p class="lead">Send us your business details, your products, and your goals &mdash; we will come back with a programme design, a commission structure, and a plan to launch.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Enquiry Type</dt>
+              <dd>Select the relevant enquiry type in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Marketing — Affiliate Marketing">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company / Brand Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company or Brand Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Full Affiliate Programme — Build &amp; Manage">Full Affiliate Programme — Build &amp; Manage</option>
+                  <option value="Programme Build Only (You Manage)">Programme Build Only (You Manage)</option>
+                  <option value="Affiliate Links &amp; Tracking Only">Affiliate Links &amp; Tracking Only</option>
+                  <option value="Admin Portal Build">Admin Portal Build</option>
+                  <option value="Partner Portal Build">Partner Portal Build</option>
+                  <option value="Commission &amp; Payout Setup">Commission &amp; Payout Setup</option>
+                  <option value="Affiliate Recruitment">Affiliate Recruitment</option>
+                  <option value="Affiliate Management (Ongoing)">Affiliate Management (Ongoing)</option>
+                  <option value="Programme Audit">Programme Audit</option>
+                  <option value="Migrate From Existing Network">Migrate From Existing Network</option>
+                  <option value="General Affiliate Enquiry">General Affiliate Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about your business, your products, your margins, and what you want the affiliate programme to achieve" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Marketing affiliate team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Marketing — home">
+            <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Marketing</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Marketing builds websites, runs social media, delivers SEO and AI optimisation, and connects brands with a ready pool of influencers and affiliate partners. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Affiliate Marketing</h3>
+          <ul>
+            <li><a href="#numbers">The Numbers</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#what-we-build">What We Build</a></li>
+            <li><a href="#who">Who Can Be An Affiliate</a></li>
+            <li><a href="#how-we-manage">How We Manage It</a></li>
+            <li><a href="#deliverables">What We Deliver</a></li>
+            <li><a href="#contact">Start a Programme</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">AM Marketing</h3>
+          <ul>
+            <li><a href="/">Marketing Home</a></li>
+            <li><a href="/website-design-development">Website Design &amp; Development</a></li>
+            <li><a href="/social-media-marketing">Social Media Marketing</a></li>
+            <li><a href="/ai-optimisation">AI Optimisation (AIO)</a></li>
+            <li><a href="/seo">Search Engine Optimisation</a></li>
+            <li><a href="/influencer-marketing">Influencer Marketing</a></li>
+            <li><a href="/affiliate-marketing">Affiliate Marketing</a></li>
+            <li><a href="/#services">All Services</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
