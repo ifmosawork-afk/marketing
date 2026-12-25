@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Website Design &amp; Development | Front End, Back End, Shopify, WordPress, WooCommerce | AM Marketing</title>
+  <meta name="description" content="Website design and development from idea to launch — front end, back end, SQL databases, static HTML, WordPress, Shopify, WooCommerce. Sites that look sharp, load fast and convert.">
+  <link rel="canonical" href="https://marketing.am-internationalgroup.com/website-design-development">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Marketing">
+  <meta property="og:title" content="Website Design &amp; Development | AM Marketing">
+  <meta property="og:description" content="From front end to back end — static HTML, WordPress, Shopify, WooCommerce, custom builds. Sites that look sharp, load fast and convert.">
+  <meta property="og:url" content="https://marketing.am-internationalgroup.com/website-design-development">
+  <meta property="og:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+  <meta property="og:image:alt" content="AM Marketing logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Website Design &amp; Development | AM Marketing">
+  <meta name="twitter:description" content="From front end to back end — sites that look sharp, load fast and convert.">
+  <meta name="twitter:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/marketing-logo.webp">
+  <link rel="apple-touch-icon" href="/marketing-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ WEBSITE DEV PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Narrow text-only sections */
+    .text-narrow {
+      max-width: 52rem;
+      margin: 0;
+    }
+    .text-narrow > p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.1em;
+    }
+    .text-narrow > p.lead {
+      color: var(--text);
+      font-size: clamp(1.15rem, 1.6vw, 1.3rem);
+      font-weight: 300;
+    }
+
+    /* Two-column text blocks */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 3.5rem;
+      margin-top: 2.5rem;
+    }
+    .two-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+    }
+    .two-col p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0 0 1rem;
+    }
+
+    /* Deep list */
+    .deep-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Platform cards grid */
+    .platform-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .platform-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .platform-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .platform-label {
+      display: inline-block;
+      margin-bottom: 0.8rem;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      background: var(--burgundy);
+      color: var(--silver-light);
+      border-radius: 2px;
+    }
+    .platform-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.55rem;
+      line-height: 1.15;
+      margin: 0 0 0.5rem;
+      color: var(--silver-light);
+    }
+    .platform-card > p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0 0 1rem;
+      line-height: 1.55;
+    }
+    .platform-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.5rem;
+    }
+    .platform-list li {
+      position: relative;
+      padding-left: 1rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      line-height: 1.5;
+    }
+    .platform-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 5px;
+      height: 5px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .platform-best {
+      margin-top: 1rem;
+      padding-top: 0.8rem;
+      border-top: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--silver);
+      font-weight: 500;
+    }
+    .platform-best strong {
+      color: var(--silver-light);
+    }
+
+    /* Step list */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Feature cards */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Stats strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Value cards */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .platform-grid { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .value-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Website Design & Development",
+    "serviceType": "Website Design and Development",
+    "url": "https://marketing.am-internationalgroup.com/website-design-development",
+    "description": "Website design and development from idea to launch — front end, back end, SQL databases, static HTML, WordPress, Shopify, WooCommerce and custom builds.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Marketing",
+      "url": "https://marketing.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide"
+  }
+  </script>
+</head>
+<body class="has-hero marketing-page website-dev-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Marketing — home">
+        <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Marketing</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Marketing Home</a></li>
+          <li><a class="nav-link is-active" href="/website-design-development" aria-current="page">Websites</a></li>
+          <li><a class="nav-link" href="/#services">All Services</a></li>
+          <li><a class="nav-link" href="/#network">Network</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?q=80&w=1169&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Marketing &middot; Website Design &amp; Development</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Websites That</span>
+            <span class="line line-accent">Look Sharp. Load Fast.</span>
+            <span class="line">Convert Every Time.</span>
+          </h1>
+          <p class="hero-lead">From a single landing page to a full e-commerce store &mdash; front end, back end, databases, static HTML, WordPress, Shopify, WooCommerce and custom builds. From your idea to launch, we build sites that work.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Start a Project</a>
+            <a class="btn btn-outline" href="#what-we-build">What We Build</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/marketing-logo.webp" width="720" height="851" alt="AM Marketing logo">
+          </div>
+          <figcaption>Design &middot; Build &middot; Launch</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Front End</span><span>Back End</span><span>SQL Databases</span><span>Static HTML</span><span>WordPress</span><span>Shopify</span><span>WooCommerce</span><span>Custom Builds</span><span>E-Commerce</span><span>Landing Pages</span><span>Web Apps</span><span>APIs</span><span>Hosting</span><span>SEO-Ready</span>
+        <span>Front End</span><span>Back End</span><span>SQL Databases</span><span>Static HTML</span><span>WordPress</span><span>Shopify</span><span>WooCommerce</span><span>Custom Builds</span><span>E-Commerce</span><span>Landing Pages</span><span>Web Apps</span><span>APIs</span><span>Hosting</span><span>SEO-Ready</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?q=80&w=764&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="Website design and development workspace">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Idea</span>
+            <span class="plate-number">→</span>
+            <span class="plate-label">Launch</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> About Our Website Services</p>
+          <h2 id="about-title" class="section-title">Websites that work <em>as hard as you do</em>.</h2>
+          <p class="lead">We design and build websites that do three things: look sharp, load fast and convert visitors into customers. Whether it's a single landing page or a full e-commerce store, the same discipline applies.</p>
+          <p>Most agencies stop at design. We go all the way down to the code &mdash; front end, back end, databases, hosting, security, performance. We understand what makes a site actually work, not just look pretty.</p>
+          <p>And we do it from start to finish: from your first idea through to the day your site goes live, and long after.</p>
+
+          <ul class="pillars" aria-label="What we deliver">
+            <li>Design</li>
+            <li>Build</li>
+            <li>Launch</li>
+            <li>Support</li>
+            <li>Grow</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the web team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="section divisions" id="stats" aria-labelledby="stats-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> Why It Matters</p>
+          <h2 id="stats-title" class="section-title">The numbers that make a <em>winning website</em>.</h2>
+          <p class="section-intro">Speed, mobile, SEO, conversion &mdash; these are the metrics that separate a website that works from one that just sits there.</p>
+        </header>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">0.05s</span>
+            <span class="stat-label">Delay before users abandon a slow mobile site — Google</span>
+          </li>
+          <li>
+            <span class="stat-value">53%</span>
+            <span class="stat-label">Of mobile visitors leave if a page takes over 3 seconds</span>
+          </li>
+          <li>
+            <span class="stat-value">75%</span>
+            <span class="stat-label">Of users judge credibility from your website design alone</span>
+          </li>
+          <li>
+            <span class="stat-value">60%</span>
+            <span class="stat-label">Of web traffic comes from mobile devices — must be mobile-first</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ FRONT END ============ -->
+    <section class="section about" id="front-end" aria-labelledby="front-end-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Front End Development</p>
+          <h2 id="front-end-title" class="section-title">The part <em>your visitors see</em>.</h2>
+          <p class="section-intro">The front end is everything a user sees, touches, and interacts with. It is design, layout, movement, responsiveness, and performance &mdash; all working together.</p>
+        </header>
+
+        <div class="text-narrow" data-reveal>
+          <p class="lead">Great front-end work turns a design into a living experience &mdash; fast, smooth, responsive, accessible on any device. It is where form meets function, and where most sites either shine or fall short.</p>
+          <p>We write clean, modern front-end code that renders fast, works beautifully on every device, and is easy to maintain. From a simple static page to a complex web application, we build interfaces that people actually enjoy using.</p>
+
+          <ul class="deep-list">
+            <li><strong>HTML5 &amp; CSS3</strong> &mdash; semantic markup, modern layout (flexbox, grid, container queries), and clean, maintainable stylesheets.</li>
+            <li><strong>JavaScript</strong> &mdash; vanilla JS or frameworks like React, Vue, or Next.js &mdash; chosen for your project, not our preference.</li>
+            <li><strong>Responsive design</strong> &mdash; mobile-first layouts that work perfectly on phones, tablets, laptops, and large screens.</li>
+            <li><strong>Accessibility (WCAG)</strong> &mdash; keyboard navigation, screen reader support, colour contrast, and semantic HTML so everyone can use your site.</li>
+            <li><strong>Performance optimisation</strong> &mdash; image compression, lazy loading, code splitting, critical CSS, caching strategies &mdash; sites that feel instant.</li>
+            <li><strong>Cross-browser compatibility</strong> &mdash; Chrome, Safari, Firefox, Edge, iOS Safari, Android Chrome &mdash; tested on all of them.</li>
+            <li><strong>Progressive Web Apps (PWAs)</strong> &mdash; installable on mobile, offline-capable, native-app feel from a single codebase.</li>
+            <li><strong>Animations &amp; interactions</strong> &mdash; smooth transitions, micro-interactions, scroll animations &mdash; adding delight without slowing things down.</li>
+            <li><strong>Dark mode &amp; theming</strong> &mdash; support for system preferences, theme switches, and custom colour systems.</li>
+            <li><strong>SEO-ready markup</strong> &mdash; semantic HTML, structured data (JSON-LD), meta tags, sitemaps, and clean URL structures baked in from day one.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BACK END ============ -->
+    <section class="section divisions" id="back-end" aria-labelledby="back-end-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> Back End Development</p>
+          <h2 id="back-end-title" class="section-title">The part <em>that makes it work</em>.</h2>
+          <p class="section-intro">The back end is the engine room &mdash; databases, servers, APIs, authentication, security, and logic. It is what makes the front end actually function.</p>
+        </header>
+
+        <div class="text-narrow" data-reveal>
+          <p class="lead">A beautiful front end means nothing without a solid back end behind it. The back end handles the data, the business logic, the security, and everything that has to run reliably at scale.</p>
+          <p>We build back ends in whatever stack fits your project &mdash; from lightweight Node.js APIs to full Python or PHP applications with SQL or NoSQL databases. Whether it's a small business site or a full SaaS platform, we build the engine to match.</p>
+
+          <ul class="deep-list">
+            <li><strong>Node.js, Python, PHP</strong> &mdash; the right language for the job. We build APIs, web applications, and back-end services in any of the major server-side stacks.</li>
+            <li><strong>SQL databases</strong> &mdash; MySQL, PostgreSQL, MariaDB &mdash; structured, reliable, well-indexed databases for transactional data.</li>
+            <li><strong>NoSQL databases</strong> &mdash; MongoDB, Redis &mdash; for flexible data, caching, and high-performance applications.</li>
+            <li><strong>REST APIs</strong> &mdash; clean, documented APIs that connect your front end to your data, and your site to the rest of the world.</li>
+            <li><strong>GraphQL APIs</strong> &mdash; flexible, efficient APIs for complex applications with multiple data sources.</li>
+            <li><strong>Authentication &amp; authorisation</strong> &mdash; secure login systems, JWT, OAuth, role-based access control, and password reset flows.</li>
+            <li><strong>Security</strong> &mdash; HTTPS everywhere, input validation, SQL injection protection, XSS prevention, CSRF protection, rate limiting, and security headers.</li>
+            <li><strong>Caching &amp; performance</strong> &mdash; Redis, CDN integration, query optimisation, and server-side caching for high-performance applications.</li>
+            <li><strong>Cloud hosting</strong> &mdash; AWS, Google Cloud, Azure, DigitalOcean, Vercel, Netlify, Cloudflare Pages &mdash; the right hosting for your project.</li>
+            <li><strong>Server management</strong> &mdash; deployment pipelines, SSL certificates, DNS, backups, monitoring, and uptime alerting.</li>
+            <li><strong>Scaling</strong> &mdash; load balancing, horizontal scaling, database replication, and CDN strategies for sites that grow.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PLATFORMS ============ -->
+    <section class="section about" id="platforms" aria-labelledby="platforms-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> Platforms &amp; Technologies</p>
+          <h2 id="platforms-title" class="section-title">The right tool for <em>the right job</em>.</h2>
+          <p class="section-intro">We are not tied to one platform. We build in whatever technology makes sense for your project &mdash; static HTML, WordPress, Shopify, WooCommerce, or a full custom build.</p>
+        </header>
+
+        <ul class="platform-grid" data-reveal>
+
+          <!-- Static HTML -->
+          <li class="platform-card">
+            <span class="platform-label">Fastest</span>
+            <h3>Static HTML</h3>
+            <p>Plain HTML, CSS, and JavaScript &mdash; no database, no server-side processing. Deploys in seconds, loads in milliseconds, and costs next to nothing to host.</p>
+            <ul class="platform-list">
+              <li>Blazing-fast load times</li>
+              <li>Zero hosting complexity</li>
+              <li>Best SEO performance</li>
+              <li>Near-zero maintenance</li>
+              <li>Deployable to any CDN</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Landing pages, portfolios, brochure sites, single-page businesses.</p>
+          </li>
+
+          <!-- WordPress -->
+          <li class="platform-card">
+            <span class="platform-label">CMS</span>
+            <h3>WordPress</h3>
+            <p>The world's most popular content management system &mdash; you edit content yourself, add pages, publish blog posts, and change things without touching code.</p>
+            <ul class="platform-list">
+              <li>Full content control</li>
+              <li>Thousands of themes &amp; plugins</li>
+              <li>Blog &amp; news built in</li>
+              <li>User roles &amp; permissions</li>
+              <li>Easy to update &amp; extend</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Blogs, business sites, news sites, membership sites, any site you'll update regularly.</p>
+          </li>
+
+          <!-- Shopify -->
+          <li class="platform-card">
+            <span class="platform-label">E-commerce</span>
+            <h3>Shopify</h3>
+            <p>The leading hosted e-commerce platform &mdash; everything you need to sell online, from cart to checkout to shipping, all managed for you.</p>
+            <ul class="platform-list">
+              <li>Store set up in days, not months</li>
+              <li>Secure payment processing</li>
+              <li>Inventory &amp; order management</li>
+              <li>Thousands of apps &amp; themes</li>
+              <li>Fully managed hosting</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Online stores, dropshipping, retail brands, subscription businesses.</p>
+          </li>
+
+          <!-- WooCommerce -->
+          <li class="platform-card">
+            <span class="platform-label">Self-Hosted E-commerce</span>
+            <h3>WooCommerce</h3>
+            <p>Full e-commerce built on WordPress &mdash; you own the data, control the stack, and have unlimited customisation potential without the platform fees.</p>
+            <ul class="platform-list">
+              <li>Full ownership &amp; control</li>
+              <li>No monthly platform fees</li>
+              <li>Deep customisation</li>
+              <li>Integrated with WordPress</li>
+              <li>Any payment gateway</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Established businesses, complex product catalogues, custom e-commerce needs.</p>
+          </li>
+
+          <!-- Custom Builds -->
+          <li class="platform-card">
+            <span class="platform-label">Full Custom</span>
+            <h3>Custom Builds</h3>
+            <p>Built from scratch &mdash; your design, your features, your stack. No platform limitations, no compromises. Everything built exactly to your requirements.</p>
+            <ul class="platform-list">
+              <li>Full control over every feature</li>
+              <li>No platform limitations</li>
+              <li>Unique functionality</li>
+              <li>Custom integrations</li>
+              <li>Built to scale</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Web applications, SaaS products, complex platforms, integrations, anything needing custom logic.</p>
+          </li>
+
+          <!-- Headless -->
+          <li class="platform-card">
+            <span class="platform-label">Hybrid</span>
+            <h3>Headless &amp; JAMstack</h3>
+            <p>WordPress or a CMS on the back end, but rendered as a fast static site on the front end &mdash; the flexibility of a CMS with the speed of static HTML.</p>
+            <ul class="platform-list">
+              <li>Best of both worlds</li>
+              <li>Ultra-fast front end</li>
+              <li>Friendly CMS behind</li>
+              <li>Global CDN delivery</li>
+              <li>Modern developer experience</li>
+            </ul>
+            <p class="platform-best"><strong>Best for:</strong> Content-heavy sites, marketing sites with blogs, sites needing both speed and editorial control.</p>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>Which platform is right for you?</strong> It depends on what you are building, who will update it, and what your budget looks like. Tell us about your project and we will recommend the right stack &mdash; not the one we prefer, the one that fits. We build in all of them.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FROM IDEA TO LAUNCH ============ -->
+    <section class="section divisions" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">06</span> From Idea to Launch</p>
+          <h2 id="process-title" class="section-title">Every website, <em>every stage</em>.</h2>
+          <p class="section-intro">From your first idea to the day your site goes live &mdash; and beyond. Here is exactly how we deliver a website from start to finish.</p>
+        </header>
+
+        <div class="about-grid about-grid--flip" data-reveal>
+          <div class="about-media">
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1542744094-3a31f272c490?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="Team planning a website project from idea to launch">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">From idea</span>
+              <span class="plate-number">→</span>
+              <span class="plate-label">to launch</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-index">07</span> The Process</p>
+            <h3 class="section-title" style="font-size: clamp(1.8rem, 2.8vw, 2.4rem);">Eight steps from <em>first meeting</em> to <em>live website</em>.</h3>
+            <p class="lead">Every project follows the same disciplined process &mdash; whether it is a one-page site or a full e-commerce store. No surprises, no dropped handoffs, no "we forgot that".</p>
+            <p>You know exactly where your project stands at every stage: what has been done, what is next, and what is needed from you. We do not disappear for weeks and reappear with a finished site &mdash; you are involved throughout.</p>
+          </div>
+        </div>
+
+        <ol class="step-list" data-reveal style="margin-top: 2.5rem;">
+          <li>
+            <h3>Discovery &amp; Brief</h3>
+            <p>We start with a conversation about your business, your goals, your audience, your competitors, and your budget. We ask the questions that shape the right website.</p>
+          </li>
+          <li>
+            <h3>Strategy &amp; Scope</h3>
+            <p>We produce a clear scope: pages, features, functionality, timelines, and price. You know exactly what you are getting and when &mdash; before any design begins.</p>
+          </li>
+          <li>
+            <h3>Design &amp; Wireframes</h3>
+            <p>Wireframes first, then full visual design. You see the layout and design of every page before any code is written &mdash; and we revise until it is right.</p>
+          </li>
+          <li>
+            <h3>Platform &amp; Tech Selection</h3>
+            <p>Static HTML, WordPress, Shopify, WooCommerce, or a custom build &mdash; we recommend the right platform for your project and confirm it with you before development starts.</p>
+          </li>
+          <li>
+            <h3>Development &amp; Build</h3>
+            <p>The build phase: front end, back end, databases, integrations, content, forms, and everything in between. You get progress updates throughout, not just at the end.</p>
+          </li>
+          <li>
+            <h3>Testing &amp; Quality Assurance</h3>
+            <p>Every page tested on mobile, tablet, and desktop; every browser checked; every form submitted; every feature verified. Broken links, slow pages, and bugs fixed before launch.</p>
+          </li>
+          <li>
+            <h3>Launch</h3>
+            <p>We deploy the site live, connect the domain, set up SSL, submit the sitemap, configure analytics, and verify everything is working. Your site goes live without a hitch.</p>
+          </li>
+          <li>
+            <h3>After Launch &amp; Support</h3>
+            <p>We do not disappear after launch. We provide training, documentation, and ongoing support &mdash; and we are here for updates, changes, and improvements for months and years to come.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section about" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> Why AM Marketing</p>
+          <h2 id="why-title" class="section-title">What makes our websites <em>different</em>.</h2>
+          <p class="section-intro">Six reasons clients choose us to design and build their websites &mdash; and to come back for the next one.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>Full-Stack Capability</h3>
+            <p>Front end, back end, databases, hosting, security, performance &mdash; we do all of it. One team, one point of contact, no finger-pointing between a designer and a developer.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Right Platform for the Job</h3>
+            <p>We are not tied to WordPress, or Shopify, or any one technology. We build in whatever makes sense &mdash; static HTML, CMS, e-commerce, or full custom. Your project, your stack.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Built for Speed</h3>
+            <p>Every site we build is optimised for performance &mdash; compressed images, lazy loading, minimal code, fast hosting. Because a slow site loses visitors before it converts them.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>SEO-Ready from Day One</h3>
+            <p>Semantic HTML, structured data, meta tags, sitemaps, fast load times, mobile-first design &mdash; the technical SEO foundation is built in, not bolted on later.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Long-Term Support</h3>
+            <p>We do not disappear after launch. We provide documentation, training, ongoing support, and updates &mdash; so your site keeps working and keeps improving.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Fixed Scope, Clear Pricing</h3>
+            <p>Before any work begins, you know exactly what you are getting, when, and for how much. No surprise invoices, no scope creep, no hidden costs.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to build your website?</h2>
+          <p>Tell us about your project &mdash; the idea, the goals, the scope. We will come back with a plan, a timeline, and a quote.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Start a Project</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">09</span> Start a Project</p>
+          <h2 id="contact-title" class="section-title">Let's Build Your Website.</h2>
+          <p class="lead">Send us your idea, your goals, and any specific requirements &mdash; and we will come back with a plan, a timeline, and a quote.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Project Type</dt>
+              <dd>Select the type of project in the form and we will route your enquiry to the right team.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Marketing — Website Design & Development">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Project Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Project Type</option>
+                  <option value="Static HTML — Landing Page">Static HTML — Landing Page</option>
+                  <option value="Static HTML — Brochure / Portfolio">Static HTML — Brochure / Portfolio</option>
+                  <option value="WordPress — Business Site">WordPress — Business Site</option>
+                  <option value="WordPress — Blog / News">WordPress — Blog / News</option>
+                  <option value="WordPress — Membership / Community">WordPress — Membership / Community</option>
+                  <option value="Shopify Store">Shopify Store</option>
+                  <option value="WooCommerce Store">WooCommerce Store</option>
+                  <option value="Custom Web Application">Custom Web Application</option>
+                  <option value="Headless / JAMstack">Headless / JAMstack</option>
+                  <option value="Redesign / Rebuild">Redesign / Rebuild</option>
+                  <option value="E-Commerce (Platform TBC)">E-Commerce (Platform TBC)</option>
+                  <option value="Not Sure — Need Advice">Not Sure — Need Advice</option>
+                  <option value="General Web Enquiry">General Web Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Tell us about your idea, your goals, and any specific features you need" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Marketing web team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Marketing — home">
+            <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Marketing</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Marketing builds websites, runs social media, delivers SEO and AI optimisation, and connects brands with a ready pool of influencers and affiliate partners. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Website Development</h3>
+          <ul>
+            <li><a href="#about">About Our Websites</a></li>
+            <li><a href="#front-end">Front End</a></li>
+            <li><a href="#back-end">Back End</a></li>
+            <li><a href="#platforms">Platforms</a></li>
+            <li><a href="#process">From Idea to Launch</a></li>
+            <li><a href="#contact">Start a Project</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">AM Marketing</h3>
+          <ul>
+            <li><a href="/">Marketing Home</a></li>
+            <li><a href="/website-design-development">Website Design &amp; Development</a></li>
+            <li><a href="/#services">All Services</a></li>
+            <li><a href="/#network">The Influence Network</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
