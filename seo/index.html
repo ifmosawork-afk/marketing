@@ -1,0 +1,1115 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Search Engine Optimisation (SEO) | Technical SEO, Content &amp; Authority | AM Marketing</title>
+  <meta name="description" content="SEO that actually works — technical SEO, content and authority. We rank you for the searches that matter to your business. From 0 clicks to thousands. No spam, no shortcuts, no black hat.">
+  <link rel="canonical" href="https://marketing.am-internationalgroup.com/seo">
+  <meta name="theme-color" content="#0e0e10">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="AM Marketing">
+  <meta property="og:title" content="Search Engine Optimisation (SEO) | AM Marketing">
+  <meta property="og:description" content="Technical SEO, content and authority. Rank for the searches that matter. From 0 clicks to thousands — no spam, no shortcuts.">
+  <meta property="og:url" content="https://marketing.am-internationalgroup.com/seo">
+  <meta property="og:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+  <meta property="og:image:alt" content="AM Marketing logo">
+  <meta property="og:locale" content="en_GB">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Search Engine Optimisation (SEO) | AM Marketing">
+  <meta name="twitter:description" content="Technical SEO, content and authority — rank for the searches that matter.">
+  <meta name="twitter:image" content="https://marketing.am-internationalgroup.com/marketing-logo.webp">
+
+  <link rel="icon" type="image/webp" href="/marketing-logo.webp">
+  <link rel="apple-touch-icon" href="/marketing-logo.webp">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@300;400;500;600&display=swap">
+
+  <link rel="stylesheet" href="https://am-internationalgroup.com/style.css">
+
+  <style>
+    /* ============ SEO PAGE ============ */
+
+    .about-grid--flip {
+      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+    }
+    .about-grid--flip .about-media { order: 2; }
+    .about-grid--flip .about-copy { order: 1; }
+
+    /* Narrow text-only sections */
+    .text-narrow {
+      max-width: 52rem;
+      margin: 0;
+    }
+    .text-narrow > p {
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 1.1em;
+    }
+    .text-narrow > p.lead {
+      color: var(--text);
+      font-size: clamp(1.15rem, 1.6vw, 1.3rem);
+      font-weight: 300;
+    }
+
+    /* Two-column text blocks */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2.5rem 3.5rem;
+      margin-top: 2.5rem;
+    }
+    .two-col h3 {
+      font-family: var(--font-display);
+      font-size: 1.7rem;
+      line-height: 1.15;
+      color: var(--silver-light);
+      margin: 0 0 1rem;
+    }
+    .two-col p {
+      color: var(--text-muted);
+      font-size: 0.95rem;
+      line-height: 1.6;
+      margin: 0 0 1rem;
+    }
+
+    /* Deep list */
+    .deep-list {
+      margin: 1rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.9rem;
+    }
+    .deep-list li {
+      position: relative;
+      padding-left: 1.3rem;
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .deep-list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.6em;
+      width: 6px;
+      height: 6px;
+      background: var(--burgundy);
+      transform: rotate(45deg);
+    }
+    .deep-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Good vs Bad SEO comparison */
+    .gb-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: 2.5rem;
+      list-style: none;
+      padding: 0;
+    }
+    .gb-card {
+      padding: 2rem 1.8rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .gb-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .gb-card--good {
+      border-top-color: #4d8a5a;
+    }
+    .gb-card--bad {
+      border-top-color: var(--burgundy);
+      background: rgba(76, 15, 26, 0.12);
+    }
+    .gb-label {
+      display: inline-block;
+      margin-bottom: 0.9rem;
+      padding: 0.3rem 0.7rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      border-radius: 2px;
+    }
+    .gb-card--good .gb-label {
+      background: rgba(77, 138, 90, 0.25);
+      color: #9dd4a9;
+    }
+    .gb-card--bad .gb-label {
+      background: var(--burgundy);
+      color: var(--silver-light);
+    }
+    .gb-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      line-height: 1.15;
+      margin: 0 0 1rem;
+      color: var(--silver-light);
+    }
+    .gb-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 0.7rem;
+    }
+    .gb-list li {
+      position: relative;
+      padding-left: 1.2rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+    .gb-list li::before {
+      position: absolute;
+      left: 0;
+      top: 0.55em;
+      width: 6px;
+      height: 6px;
+      transform: rotate(45deg);
+    }
+    .gb-card--good .gb-list li::before { background: #4d8a5a; }
+    .gb-card--bad .gb-list li::before { background: var(--burgundy); }
+    .gb-list strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Step list */
+    .step-list {
+      margin: 1.5rem 0 0;
+      padding: 0;
+      list-style: none;
+      display: grid;
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      counter-reset: step;
+    }
+    .step-list li {
+      position: relative;
+      padding: 1.5rem 1.6rem 1.5rem 4.2rem;
+      background: var(--graphite);
+      counter-increment: step;
+      transition: background-color 0.4s var(--ease);
+    }
+    .step-list li:hover { background: var(--graphite-2); }
+    .step-list li::before {
+      content: counter(step, decimal-leading-zero);
+      position: absolute;
+      left: 1.6rem;
+      top: 1.4rem;
+      font-family: var(--font-display);
+      font-size: 1.4rem;
+      line-height: 1;
+      color: var(--burgundy);
+      filter: brightness(1.6);
+    }
+    .step-list h3 {
+      font-size: 1.15rem;
+      font-weight: 500;
+      color: var(--silver-light);
+      margin: 0 0 0.35rem;
+      line-height: 1.2;
+    }
+    .step-list p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Feature cards */
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 1.5rem 0 0;
+      padding: 0;
+    }
+    .feature-card {
+      padding: 1.8rem 1.5rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-top: 2px solid var(--line-strong);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .feature-card:hover {
+      border-color: var(--line-strong);
+      border-top-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .feature-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .feature-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Callout */
+    .callout {
+      margin: 2rem 0 0;
+      padding: 1.5rem 1.7rem;
+      border-left: 2px solid var(--burgundy);
+      background: rgba(76, 15, 26, 0.22);
+      font-size: 1.02rem;
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .callout strong { color: var(--silver-light); font-weight: 500; }
+
+    /* Stats strip */
+    .stat-strip {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 1px;
+      background: var(--line);
+      border: 1px solid var(--line);
+      list-style: none;
+      margin: 2.5rem 0 0;
+      padding: 0;
+    }
+    .stat-strip li {
+      background: var(--graphite);
+      padding: 1.5rem 1.3rem;
+    }
+    .stat-value {
+      display: block;
+      font-family: var(--font-display);
+      font-size: clamp(1.8rem, 2.6vw, 2.4rem);
+      line-height: 1;
+      color: var(--silver-light);
+      margin-bottom: 0.45rem;
+    }
+    .stat-label {
+      display: block;
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--text-dim);
+      line-height: 1.4;
+    }
+
+    /* Value cards */
+    .value-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 1.25rem;
+      list-style: none;
+      margin: 2rem 0 0;
+      padding: 0;
+    }
+    .value-card {
+      padding: 1.8rem 1.6rem;
+      background: var(--graphite);
+      border: 1px solid var(--line);
+      border-left: 2px solid var(--burgundy);
+      transition: border-color 0.4s var(--ease), transform 0.4s var(--ease);
+    }
+    .value-card:hover {
+      border-color: var(--line-strong);
+      border-left-color: var(--silver);
+      transform: translateY(-3px);
+    }
+    .value-card h3 {
+      font-family: var(--font-display);
+      font-size: 1.35rem;
+      line-height: 1.15;
+      margin: 0 0 0.6rem;
+      color: var(--silver-light);
+    }
+    .value-card p {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      margin: 0;
+      line-height: 1.55;
+    }
+
+    /* Spam email callout — special look */
+    .spam-box {
+      margin: 2rem 0 0;
+      padding: 2rem 1.8rem;
+      background: rgba(76, 15, 26, 0.22);
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--burgundy);
+    }
+    .spam-box h3 {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      line-height: 1.15;
+      margin: 0 0 0.8rem;
+      color: var(--silver-light);
+    }
+    .spam-box p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin: 0 0 0.9rem;
+    }
+    .spam-box p:last-child { margin-bottom: 0; }
+    .spam-quote {
+      margin: 1rem 0;
+      padding: 0.9rem 1.2rem;
+      background: rgba(0, 0, 0, 0.35);
+      border-left: 2px solid var(--line-strong);
+      font-family: var(--font-display);
+      font-size: 1.05rem;
+      font-style: italic;
+      color: var(--silver-light);
+      line-height: 1.45;
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+      .about-grid--flip { grid-template-columns: 1fr; }
+      .about-grid--flip .about-media,
+      .about-grid--flip .about-copy { order: initial; }
+      .two-col { grid-template-columns: 1fr; gap: 2rem; }
+      .gb-grid { grid-template-columns: 1fr; }
+      .feature-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .value-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 720px) {
+      .feature-grid { grid-template-columns: 1fr; }
+      .stat-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+
+  <link rel="preload" as="image"
+        href="https://images.unsplash.com/photo-1594663653925-365bcbf7ef86?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+        fetchpriority="high">
+
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="https://am-internationalgroup.com/script.js" defer></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Search Engine Optimisation (SEO)",
+    "serviceType": "SEO Services",
+    "url": "https://marketing.am-internationalgroup.com/seo",
+    "description": "Technical SEO, content and authority — rank for the searches that matter to your business. From 0 clicks to thousands. No spam, no shortcuts, no black hat.",
+    "provider": {
+      "@type": "Organization",
+      "name": "AM Marketing",
+      "url": "https://marketing.am-internationalgroup.com/",
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "AM International Group",
+        "url": "https://am-internationalgroup.com/"
+      }
+    },
+    "areaServed": "Worldwide"
+  }
+  </script>
+</head>
+<body class="has-hero marketing-page seo-page">
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="/" aria-label="AM Marketing — home">
+        <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+        <span class="brand-text">
+          <span class="brand-name">AM Marketing</span>
+          <span class="brand-sub">Group</span>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">
+        <span class="visually-hidden">Open menu</span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+        <span class="nav-toggle-bar"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="/">Marketing Home</a></li>
+          <li><a class="nav-link is-active" href="/seo" aria-current="page">SEO</a></li>
+          <li><a class="nav-link" href="/#services">All Services</a></li>
+          <li><a class="nav-link" href="/#network">Network</a></li>
+          <li class="nav-cta">
+            <a class="btn btn-outline btn-sm" href="#contact">Get a Quote</a>
+          </li>
+        </ul>
+
+        <div class="nav-panel-footer">
+          <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+          <a href="tel:+447943146345">+44 7943 146345</a>
+        </div>
+      </nav>
+
+      <div class="nav-backdrop" id="nav-backdrop" hidden></div>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="https://images.unsplash.com/photo-1594663653925-365bcbf7ef86?q=80&w=1171&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+             width="1600" height="900" alt="" fetchpriority="high">
+      </div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">AM Marketing &middot; Search Engine Optimisation</p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="line">Rank for the Searches</span>
+            <span class="line line-accent">That Actually Matter.</span>
+            <span class="line">Not the Easy Ones.</span>
+          </h1>
+          <p class="hero-lead">Technical SEO, content and authority &mdash; done properly. We help you rank for the searches that bring real customers to your business, not just the ones that are easy to win. From 0 clicks to thousands.</p>
+          <div class="hero-actions">
+            <a class="btn btn-silver" href="#contact">Get a Free SEO Audit</a>
+            <a class="btn btn-outline" href="#about">What Is SEO?</a>
+          </div>
+        </div>
+
+        <figure class="hero-emblem">
+          <div class="emblem-frame">
+            <img src="/marketing-logo.webp" width="720" height="851" alt="AM Marketing logo">
+          </div>
+          <figcaption>Technical &middot; Content &middot; Authority</figcaption>
+        </figure>
+      </div>
+
+      <a class="hero-scroll" href="#about" aria-label="Scroll to About">
+        <span></span>
+      </a>
+    </section>
+
+    <!-- Sector band -->
+    <div class="sector-band" aria-hidden="true">
+      <div class="sector-track">
+        <span>Technical SEO</span><span>On-Page SEO</span><span>Content</span><span>Authority</span><span>Backlinks</span><span>Local SEO</span><span>E-Commerce SEO</span><span>Keyword Research</span><span>Site Speed</span><span>Schema</span><span>Mobile-First</span><span>Core Web Vitals</span><span>Search Console</span><span>Crawlability</span>
+        <span>Technical SEO</span><span>On-Page SEO</span><span>Content</span><span>Authority</span><span>Backlinks</span><span>Local SEO</span><span>E-Commerce SEO</span><span>Keyword Research</span><span>Site Speed</span><span>Schema</span><span>Mobile-First</span><span>Core Web Vitals</span><span>Search Console</span><span>Crawlability</span>
+      </div>
+    </div>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-media" data-reveal>
+          <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1560472354-b33ff0c44a43?q=80&w=1251&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                 width="760" height="951" loading="lazy" decoding="async"
+                 alt="A laptop screen showing search analytics and rankings">
+          </div>
+          <div class="about-plate" aria-hidden="true">
+            <span class="plate-label">Rankings</span>
+            <span class="plate-number">SEO</span>
+            <span class="plate-label">Done properly</span>
+          </div>
+        </div>
+
+        <div class="about-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">01</span> What Is SEO?</p>
+          <h2 id="about-title" class="section-title">What SEO actually <em>is</em> &mdash; and what it is not.</h2>
+          <p class="lead">SEO is the practice of making your website more visible on Google (and other search engines) for the searches your customers actually type in. That's it. That's the whole thing.</p>
+          <p>When someone searches "plumber near me" or "best coffee shop in London" or "how to fix a leaking tap" &mdash; you want your business to be the answer they find. SEO is the work that makes that happen, consistently, over time.</p>
+          <p>It is not magic. It is not a secret formula. It is not something you can buy from a stranger on the internet. It is a combination of three things: <strong>technical foundations</strong>, <strong>great content</strong>, and <strong>real authority</strong> &mdash; built properly and improved over months and years.</p>
+
+          <ul class="pillars" aria-label="What SEO covers">
+            <li>Technical</li>
+            <li>Content</li>
+            <li>Authority</li>
+            <li>User Experience</li>
+            <li>Local SEO</li>
+          </ul>
+
+          <div class="about-contact">
+            <p class="about-contact-label">Speak with the SEO team</p>
+            <a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a>
+            <a href="tel:+447943146345">+44 7943 146345</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE SPAM EMAILS ============ -->
+    <section class="section divisions" id="spam" aria-labelledby="spam-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">02</span> The Emails You Get Every Day</p>
+          <h2 id="spam-title" class="section-title">"Your SEO is bad. <em>We can fix it.</em>"</h2>
+          <p class="section-intro">You've seen them. The emails promising to fix your SEO, rank you #1 on Google, and get you thousands of visitors &mdash; all for a "free audit" and a suspiciously low price. Let's talk about whether they are telling the truth.</p>
+        </header>
+
+        <div class="text-narrow" data-reveal>
+
+          <div class="spam-box">
+            <h3>The typical email</h3>
+            <p class="spam-quote">"Hi, we ran a quick audit on your website and found 47 critical errors. Your SEO is severely underperforming. We can fix all of these in 30 days for £299. Reply for a free report."</p>
+            <p><strong>Let's be honest:</strong> these emails are almost always automated, sent to millions of addresses at once, and based on a template. They are not looking at your website specifically. They do not know your business, your customers, or your market.</p>
+          </div>
+
+          <p>Here is the truth about those emails:</p>
+
+          <ul class="deep-list">
+            <li><strong>The "audit" is automated</strong> &mdash; usually a script that runs a few free tools (PageSpeed Insights, Wappalyzer, a basic crawler) and spits out a scary-looking report. It doesn't tell you anything you couldn't find out yourself in five minutes.</li>
+            <li><strong>They send the same email to everyone</strong> &mdash; send the exact same template to a law firm, a restaurant and a software company. The "47 critical errors" are the same 47 errors on every site.</li>
+            <li><strong>They promise rankings they cannot guarantee</strong> &mdash; nobody can guarantee #1 on Google. Google itself says so. Anyone who promises it is either lying or using black-hat tactics that will get you penalised later.</li>
+            <li><strong>The "fix" is usually low-quality backlinks</strong> &mdash; the most common trick is to buy thousands of spammy links from cheap PBNs, blast them at your site, and hope Google doesn't notice. Google does notice. And it takes months to recover from.</li>
+            <li><strong>They often target small businesses on purpose</strong> &mdash; because a small business is less likely to have a proper SEO team or an audit already done. They are relying on you not knowing better.</li>
+            <li><strong>If the site is actually fine, they will find "issues" anyway</strong> &mdash; no site is perfect. They will pick the most technical-sounding warnings and turn them into a sales pitch. Missing meta description? Not a crisis. Missing alt text? Worth fixing, not an emergency.</li>
+            <li><strong>They go quiet after you pay</strong> &mdash; and the links, if any get built, are designed to look like activity in month 1 and quietly stop. By month 3 you're paying for nothing and your rankings haven't moved (or worse, have dropped).</li>
+          </ul>
+
+          <div class="callout">
+            <strong>So what should you do when you get one?</strong> Delete it. If you're genuinely unsure whether your SEO needs work &mdash; that's fine. Get a real, human audit from someone who will actually look at your site, understand your business, and tell you honestly what needs to be done. That's exactly what we offer, and it's free.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT MAKES GOOD VS BAD SEO ============ -->
+    <section class="section about" id="good-vs-bad" aria-labelledby="good-vs-bad-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">03</span> Good SEO vs Bad SEO</p>
+          <h2 id="good-vs-bad-title" class="section-title">What makes SEO <em>good</em> &mdash; and what makes it bad.</h2>
+          <p class="section-intro">Not all SEO is created equal. Two agencies can both say they "do SEO" and deliver completely opposite results. Here is the honest breakdown of what separates the two.</p>
+        </header>
+
+        <ul class="gb-grid" data-reveal>
+
+          <li class="gb-card gb-card--good">
+            <span class="gb-label">Good SEO</span>
+            <h3>Builds long-term ranking</h3>
+            <ul class="gb-list">
+              <li><strong>Real content that answers real questions</strong> &mdash; written for humans, not algorithms. Thorough, useful, honest.</li>
+              <li><strong>Technical foundations fixed properly</strong> &mdash; fast loading, mobile-friendly, clean HTML, properly indexed, no crawl errors.</li>
+              <li><strong>Real authority earned over time</strong> &mdash; backlinks from genuine, high-quality sites. Earned through useful content, PR, guest writing, directory presence.</li>
+              <li><strong>Slow, steady, compounding progress</strong> &mdash; rankings rise over months, then keep rising. Harder to gain, harder to lose.</li>
+              <li><strong>Transparent reporting</strong> &mdash; real traffic, real rankings, real conversions. No vanity metrics, no fudged numbers.</li>
+              <li><strong>Alignment with Google's guidelines</strong> &mdash; working with the algorithm, not against it. Updates help you, not hurt you.</li>
+              <li><strong>Focus on the searches that matter</strong> &mdash; not just high-volume keywords, but the terms real customers use to find real businesses.</li>
+              <li><strong>Compounds over time</strong> &mdash; the traffic you build today keeps producing for years. Not dependent on ad spend.</li>
+              <li><strong>Local + national strategy</strong> &mdash; ranking for both "near me" searches and broader category terms, as appropriate.</li>
+              <li><strong>Integrates with other channels</strong> &mdash; SEO supports your content, social, email, and paid efforts &mdash; not fighting against them.</li>
+            </ul>
+          </li>
+
+          <li class="gb-card gb-card--bad">
+            <span class="gb-label">Bad SEO</span>
+            <h3>Burns money and rankings</h3>
+            <ul class="gb-list">
+              <li><strong>Keyword stuffing</strong> &mdash; unnatural phrases jammed into content to trick search engines. Google detects this easily and penalises it.</li>
+              <li><strong>Bought backlinks from spam sites</strong> &mdash; the classic "get 1000 backlinks for £50" offer. These are almost always from PBNs, blog networks, or link farms. Google devalues them or penalises them.</li>
+              <li><strong>Thin content or AI-generated filler</strong> &mdash; pages that technically exist but say nothing. Low quality, high volume. Google's Helpful Content system ignores them.</li>
+              <li><strong>Hidden text and cloaking</strong> &mdash; white text on white backgrounds, keywords hidden in code, showing different content to search engines than to users. Penalty territory.</li>
+              <li><strong>Guaranteed #1 rankings</strong> &mdash; anyone promising guaranteed top positions is lying. Google itself says nobody can guarantee rankings.</li>
+              <li><strong>Duplicate content across many pages</strong> &mdash; spinning articles, city pages with just the location changed, copied content from competitors.</li>
+              <li><strong>Technical mess ignored</strong> &mdash; slow site, broken links, poor mobile experience, missing sitemap. Or worse, blocked robots.txt or noindex tags accidentally hiding pages from Google.</li>
+              <li><strong>Focusing on volume, not relevance</strong> &mdash; ranking for "shoes" when you sell running shoes is useless. Bad SEO chases traffic, good SEO chases customers.</li>
+              <li><strong>No reporting, no accountability</strong> &mdash; "we're working on it" for months with no evidence of progress. Vanity metrics only ("you got 3,000 impressions!") with no clicks or conversions.</li>
+              <li><strong>Black hat tactics</strong> &mdash; buying links, Private Blog Networks, doorway pages, redirect chains, automated content. All forbidden by Google. All eventually penalised.</li>
+            </ul>
+          </li>
+
+        </ul>
+
+        <div class="callout" data-reveal>
+          <strong>The test is simple.</strong> Good SEO takes months to build and years to lose. Bad SEO delivers "results" in weeks &mdash; usually by burning through your domain's trust &mdash; and then your rankings collapse. If someone promises quick results, they are not doing SEO properly.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE NUMBERS ============ -->
+    <section class="section divisions" id="numbers" aria-labelledby="numbers-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">04</span> The Numbers</p>
+          <h2 id="numbers-title" class="section-title">Why SEO <em>is worth it</em>.</h2>
+          <p class="section-intro">SEO is not a quick win &mdash; but it is one of the highest-ROI marketing channels available. Here are the numbers that make the case.</p>
+        </header>
+
+        <ul class="stat-strip" data-reveal>
+          <li>
+            <span class="stat-value">53%</span>
+            <span class="stat-label">Of all web traffic comes from organic search — more than every other channel combined</span>
+          </li>
+          <li>
+            <span class="stat-value">27%</span>
+            <span class="stat-label">Of the first page's clicks go to the #1 result — position matters enormously</span>
+          </li>
+          <li>
+            <span class="stat-value">8.5x</span>
+            <span class="stat-label">Higher click-through rate for organic results compared to paid ads</span>
+          </li>
+          <li>
+            <span class="stat-value">$0.00</span>
+            <span class="stat-label">Cost per click on organic search results — traffic keeps coming after the investment is made</span>
+          </li>
+        </ul>
+
+        <div class="text-narrow" data-reveal style="margin-top: 2.5rem;">
+          <p>What SEO actually delivers for a business:</p>
+
+          <ul class="deep-list">
+            <li><strong>Compounding traffic</strong> &mdash; unlike paid ads, which stop the moment you stop paying, SEO traffic keeps coming. The work you do today is still producing results two years from now.</li>
+            <li><strong>High-intent visitors</strong> &mdash; someone who searches "emergency plumber London" is ready to buy. Unlike social media browsing, search traffic arrives with intent.</li>
+            <li><strong>Trust and credibility</strong> &mdash; ranking #1 for important searches carries an implicit endorsement. Users trust the top result more than an ad.</li>
+            <li><strong>Cost efficiency</strong> &mdash; over 12–24 months, organic traffic typically costs a fraction of what the same traffic would cost through paid ads.</li>
+            <li><strong>Competitive advantage</strong> &mdash; once you rank #1 for a term, it is very hard for competitors to displace you. Long-term rankings compound over years.</li>
+            <li><strong>Works while you sleep</strong> &mdash; a top ranking keeps bringing traffic 24/7, without ongoing spend. The investment pays back every single day.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW WE HELP ============ -->
+    <section class="section about" id="how-we-help" aria-labelledby="how-we-help-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">05</span> How We Help</p>
+          <h2 id="how-we-help-title" class="section-title">From 0 clicks to <em>thousands</em>.</h2>
+          <p class="section-intro">Whether your site is brand new and getting zero traffic, or already ranking but stuck on page 2 &mdash; we have a process that gets you the search traffic you deserve.</p>
+        </header>
+
+        <div class="about-grid about-grid--flip" data-reveal>
+          <div class="about-media">
+            <div class="about-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1115&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+                   width="760" height="951" loading="lazy" decoding="async"
+                   alt="Search analytics showing traffic growth over time">
+            </div>
+            <div class="about-plate" aria-hidden="true">
+              <span class="plate-label">Traffic</span>
+              <span class="plate-number">↑</span>
+              <span class="plate-label">Compounding</span>
+            </div>
+          </div>
+
+          <div class="about-copy">
+            <p class="eyebrow"><span class="eyebrow-index">06</span> Our Approach</p>
+            <h3 class="section-title" style="font-size: clamp(1.8rem, 2.8vw, 2.4rem);">Three foundations. <em>Built in the right order.</em></h3>
+            <p class="lead">SEO has three pillars: technical, content, and authority. Get the technical right first, then content, then authority. Skip a pillar and the whole thing collapses.</p>
+            <p>Every engagement we run covers all three &mdash; because all three are needed for rankings that actually hold. We do not skip steps. We do not chase shortcuts. We build SEO properly, so it lasts.</p>
+          </div>
+        </div>
+
+        <!-- The three pillars, detailed -->
+        <div class="two-col" data-reveal>
+
+          <div>
+            <h3>1. Technical SEO</h3>
+            <p>The foundations. If Google can't crawl, index and understand your site, nothing else matters. We fix the technical stuff first.</p>
+            <ul class="deep-list">
+              <li><strong>Crawlability</strong> &mdash; making sure Google can reach and understand every page on your site, with a clean robots.txt and XML sitemap.</li>
+              <li><strong>Indexation</strong> &mdash; making sure the right pages are indexed and the wrong ones aren't. No duplicate content, no dead pages in the index.</li>
+              <li><strong>Site speed &amp; Core Web Vitals</strong> &mdash; fast load times, good LCP, low CLS, fast INP. Google measures this and it affects rankings.</li>
+              <li><strong>Mobile-first</strong> &mdash; Google indexes the mobile version of your site. If mobile is slow or broken, rankings suffer.</li>
+              <li><strong>Site structure &amp; internal linking</strong> &mdash; clear hierarchy, sensible URL structure, internal links that guide Google and users alike.</li>
+              <li><strong>Schema markup</strong> &mdash; structured data (JSON-LD) that helps Google understand your content and can earn rich results.</li>
+              <li><strong>HTTPS &amp; security</strong> &mdash; a secure site is a baseline requirement. HTTP sites rank lower and lose trust.</li>
+              <li><strong>Canonical tags</strong> &mdash; telling Google which version of a page is the "main" one, preventing duplicate content issues.</li>
+              <li><strong>Search Console setup</strong> &mdash; connecting your site to Google Search Console to see exactly what Google sees.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>2. Content</h3>
+            <p>What your customers actually search for. Content is what makes you rank &mdash; but only if it's the right content, written the right way.</p>
+            <ul class="deep-list">
+              <li><strong>Keyword research</strong> &mdash; finding the searches your customers actually use, not just the ones with the highest volume.</li>
+              <li><strong>Search intent</strong> &mdash; understanding what the searcher wants (information? a product? a service?) and matching the content to it.</li>
+              <li><strong>On-page optimisation</strong> &mdash; titles, headings, meta descriptions, image alt text, internal links, URL structure.</li>
+              <li><strong>Content that answers</strong> &mdash; pages that actually answer the question the searcher asked, rather than just talking about the topic.</li>
+              <li><strong>Content depth</strong> &mdash; covering the topic properly, not skimming the surface. Google prefers pages that are genuinely comprehensive.</li>
+              <li><strong>Content freshness</strong> &mdash; updating important pages regularly so they stay relevant and current.</li>
+              <li><strong>Topic clusters</strong> &mdash; building a pillar page on a main topic plus supporting articles, all interlinked to build topic authority.</li>
+              <li><strong>E-E-A-T signals</strong> &mdash; Experience, Expertise, Authoritativeness, Trustworthiness. Showing the content is written by real experts with real experience.</li>
+              <li><strong>Local content</strong> &mdash; local service pages, location mentions, Google Business Profile optimisation for local searches.</li>
+            </ul>
+          </div>
+
+        </div>
+
+        <div class="two-col" data-reveal>
+          <div>
+            <h3>3. Authority</h3>
+            <p>The proof that others trust you. Google uses backlinks and mentions across the web as a signal of credibility &mdash; a bit like votes for your site.</p>
+            <ul class="deep-list">
+              <li><strong>Quality over quantity</strong> &mdash; one link from a respected industry publication is worth more than 100 links from low-quality directories.</li>
+              <li><strong>Digital PR &amp; earned media</strong> &mdash; getting mentioned by news sites, industry publications, journalists, and experts.</li>
+              <li><strong>Guest content</strong> &mdash; writing genuine, valuable articles for respected websites in your industry &mdash; with a link back to your site.</li>
+              <li><strong>Citations &amp; directories</strong> &mdash; consistent name, address, and phone number (NAP) across business directories, especially for local SEO.</li>
+              <li><strong>Reviews</strong> &mdash; genuine customer reviews on Google, Trustpilot, Yelp, industry directories &mdash; a strong signal of trust.</li>
+              <li><strong>Brand mentions</strong> &mdash; even without a link, mentions of your brand name across the web build authority signals.</li>
+              <li><strong>Competitor gap analysis</strong> &mdash; finding the links your competitors have and identifying gaps you can fill.</li>
+              <li><strong>Disavowal</strong> &mdash; cleaning up any spammy or toxic backlinks pointing to your site so they don't hurt your reputation.</li>
+            </ul>
+          </div>
+
+          <div>
+            <h3>What "0 clicks to thousands" actually looks like</h3>
+            <p>A realistic timeline for a new or underperforming site:</p>
+            <ul class="deep-list">
+              <li><strong>Months 1–2: Foundations</strong> &mdash; technical SEO fixed, site speed improved, Search Console connected, keyword research done, initial content plan agreed.</li>
+              <li><strong>Months 2–4: Content live</strong> &mdash; key pages published and optimised. First crawl by Google. First impressions, first clicks.</li>
+              <li><strong>Months 4–6: Early rankings</strong> &mdash; low-competition terms start ranking on page 2–3. Content begins to age into search results.</li>
+              <li><strong>Months 6–9: Climbing</strong> &mdash; page 2 rankings start moving to page 1 for less competitive terms. Traffic visible and growing.</li>
+              <li><strong>Months 9–12: Authority kicking in</strong> &mdash; backlinks begin to lift whole-site authority. Multiple pages on page 1 for target terms.</li>
+              <li><strong>Months 12–18: Compounding</strong> &mdash; traffic roughly doubles or triples from month 6. High-competition terms start ranking. New content earns rankings faster.</li>
+              <li><strong>Months 18+: Established</strong> &mdash; you become a recognised player in your category. Rankings stabilise and defend. New content earns rankings quickly.</li>
+            </ul>
+            <p><strong>Important:</strong> SEO is not a 30-day project. Anyone promising quick results is not doing it properly. But once rankings are established, they are extremely durable &mdash; unlike paid ads that stop the moment you stop paying.</p>
+          </div>
+        </div>
+
+        <div class="callout" data-reveal>
+          <strong>What if my site is already ranking?</strong> Then we focus on defending and expanding &mdash; stopping competitor threats, expanding into new terms, improving conversions from existing traffic. The same three pillars (technical, content, authority) still apply &mdash; just with a different order of priority.
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHAT WE DELIVER ============ -->
+    <section class="section divisions" id="deliverables" aria-labelledby="deliverables-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">07</span> What We Deliver</p>
+          <h2 id="deliverables-title" class="section-title">Everything included in <em>an SEO engagement</em>.</h2>
+          <p class="section-intro">A full SEO engagement touches every part of your site and presence that affects rankings. Here is exactly what we cover.</p>
+        </header>
+
+        <ul class="feature-grid" data-reveal>
+
+          <li class="feature-card">
+            <h3>Full Technical Audit</h3>
+            <p>Comprehensive crawl of your entire site &mdash; crawlability, indexation, speed, mobile, Core Web Vitals, schema, internal linking, canonical tags, HTTPS, everything.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Keyword Research</h3>
+            <p>Deep research into the searches your customers actually make &mdash; not just high-volume keywords, but the terms that actually convert to customers.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>On-Page Optimisation</h3>
+            <p>Titles, headings, meta descriptions, image alt text, URL structure, internal links &mdash; every page optimised for the searches it should be ranking for.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Content Strategy &amp; Creation</h3>
+            <p>Content plan and content creation &mdash; pages, blog posts, guides &mdash; written to answer the questions your customers actually search for.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Technical Fixes</h3>
+            <p>Site speed improvements, Core Web Vitals fixes, crawlability issues, sitemap, robots.txt, canonical tags, HTTPS &mdash; all the technical things that hold sites back.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Schema Markup</h3>
+            <p>JSON-LD structured data across your key pages &mdash; Organization, LocalBusiness, Product, Service, FAQPage, Article, Review &mdash; for rich results and AI visibility.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Local SEO</h3>
+            <p>Google Business Profile optimisation, local citations, NAP consistency, review management, and location page optimisation for local searches.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Authority Building</h3>
+            <p>Digital PR, guest content, high-quality backlink acquisition, directory presence, review management &mdash; building the trust signals Google values.</p>
+          </li>
+
+          <li class="feature-card">
+            <h3>Monthly Reporting</h3>
+            <p>Real numbers &mdash; rankings, clicks, impressions, traffic, conversions. Before/after comparisons. Clear next steps. No vanity metrics, no fluff.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ PROCESS ============ -->
+    <section class="section about" id="process" aria-labelledby="process-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">08</span> How We Work</p>
+          <h2 id="process-title" class="section-title">From audit to <em>rankings</em>.</h2>
+          <p class="section-intro">Every engagement follows the same sequence &mdash; so you know exactly what happens, in what order, and what results to expect.</p>
+        </header>
+
+        <ol class="step-list" data-reveal>
+          <li>
+            <h3>Discovery &amp; Free SEO Audit</h3>
+            <p>We start by understanding your business, your customers, your goals, and your competition. Then we audit your current SEO &mdash; technical, content, authority &mdash; and produce a clear report showing exactly where you stand.</p>
+          </li>
+          <li>
+            <h3>Strategy &amp; Roadmap</h3>
+            <p>You receive a clear SEO strategy: which keywords to target, which pages to create or fix, what technical work is needed, what authority-building work to do, and what results to expect over 3, 6 and 12 months.</p>
+          </li>
+          <li>
+            <h3>Technical Foundation</h3>
+            <p>We fix the technical issues first &mdash; because if Google can't crawl or understand your site, nothing else works. Speed, mobile, schema, sitemap, robots, canonical, structure &mdash; all sorted.</p>
+          </li>
+          <li>
+            <h3>Content Optimisation &amp; Creation</h3>
+            <p>We optimise existing pages and write new content &mdash; targeting the searches that matter, answering the questions your customers ask, in the format Google wants to rank.</p>
+          </li>
+          <li>
+            <h3>Authority Building</h3>
+            <p>Digital PR, guest content, high-quality backlink acquisition, directory presence, review management &mdash; building the trust signals Google needs to rank you for competitive terms.</p>
+          </li>
+          <li>
+            <h3>Monitor &amp; Iterate</h3>
+            <p>Monthly reporting on rankings, clicks, traffic and conversions. We measure what is working, adjust strategy, and double down on the wins. Then we do it again &mdash; better.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ WHY US ============ -->
+    <section class="section divisions" id="why" aria-labelledby="why-title">
+      <div class="container">
+        <header class="section-head section-head--stacked" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">09</span> Why AM Marketing</p>
+          <h2 id="why-title" class="section-title">What makes our SEO <em>different</em>.</h2>
+          <p class="section-intro">Six reasons brands choose us for SEO &mdash; and stay with us as their rankings grow.</p>
+        </header>
+
+        <ul class="value-grid" data-reveal>
+
+          <li class="value-card">
+            <h3>White-Hat Only</h3>
+            <p>No shortcuts, no black hat, no dodgy backlinks. We do SEO the right way &mdash; which means it lasts and doesn't put your site at risk of a Google penalty.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>All Three Pillars</h3>
+            <p>Technical, content and authority &mdash; all delivered under one roof. No finger-pointing between vendors, no gaps in your strategy, no missed steps.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Real, Honest Reporting</h3>
+            <p>Real rankings, real traffic, real conversions. No vanity metrics, no fudged numbers, no "we're working on it" without evidence. You always know exactly where you stand.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>SEO + AIO Together</h3>
+            <p>We optimise for Google and for AI search (ChatGPT, Gemini, Perplexity) at the same time &mdash; because the same foundations feed both. Win in Google and in AI simultaneously.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Local + National</h3>
+            <p>Whether your customers are in one city or across the whole country, we build the right strategy &mdash; including local SEO for "near me" searches and national SEO for broader terms.</p>
+          </li>
+
+          <li class="value-card">
+            <h3>Integrated With Your Website</h3>
+            <p>We also build websites &mdash; so if your site needs fixing at the foundations level, we can rebuild it properly. SEO and development in one team, no conflicting priorities.</p>
+          </li>
+
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ CTA BAND ============ -->
+    <section class="cta-band" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div>
+          <h2 id="cta-title">Ready to get found on Google?</h2>
+          <p>Tell us about your business, your website, and your goals. We will run a free SEO audit and show you exactly where you stand.</p>
+        </div>
+        <a class="btn btn-silver" href="#contact">Get a Free SEO Audit</a>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-grid">
+        <div class="contact-copy" data-reveal>
+          <p class="eyebrow"><span class="eyebrow-index">10</span> Get a Free SEO Audit</p>
+          <h2 id="contact-title" class="section-title">Let's Get You Found.</h2>
+          <p class="lead">Send us your website and your goals &mdash; we will run a free, honest SEO audit showing exactly where you stand, what is holding you back, and what it will take to rank for the searches that matter.</p>
+
+          <dl class="contact-details">
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></dd>
+            </div>
+            <div>
+              <dt>Telephone</dt>
+              <dd><a href="tel:+447943146345">+44 7943 146345</a></dd>
+            </div>
+            <div>
+              <dt>Address</dt>
+              <dd>Hawkins Road, London UK NW10 9DF</dd>
+            </div>
+            <div>
+              <dt>Website</dt>
+              <dd>Include your website URL in the message &mdash; we will run a free audit and get back to you with the results.</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="form-panel" data-reveal>
+          <form class="contact-form" id="contact-form" action="https://api.web3forms.com/submit" method="POST" novalidate>
+            <input type="hidden" name="access_key" value="7583fe1c-b44f-4757-bfa0-e66166a07b3f">
+            <input type="hidden" name="from_name" value="AM Marketing — SEO">
+            <input type="checkbox" name="botcheck" class="hp-field" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Full Name <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-name" type="text" name="name" placeholder="Full Name" autocomplete="name" required aria-describedby="f-name-error">
+                <p class="field-error" id="f-name-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-company">Company Name</label>
+                <input id="f-company" type="text" name="company" placeholder="Company Name" autocomplete="organization">
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="field">
+                <label for="f-email">Email Address <span class="req" aria-hidden="true">*</span></label>
+                <input id="f-email" type="email" name="email" placeholder="Email Address" autocomplete="email" required aria-describedby="f-email-error">
+                <p class="field-error" id="f-email-error"></p>
+              </div>
+              <div class="field">
+                <label for="f-phone">Phone Number <span class="optional">(optional)</span></label>
+                <input id="f-phone" type="tel" name="phone" placeholder="Phone Number" autocomplete="tel" aria-describedby="f-phone-error">
+                <p class="field-error" id="f-phone-error"></p>
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="f-subject">Enquiry Type <span class="req" aria-hidden="true">*</span></label>
+              <div class="select-wrap">
+                <select id="f-subject" name="subject" required aria-describedby="f-subject-error">
+                  <option value="">Select Enquiry Type</option>
+                  <option value="Free SEO Audit">Free SEO Audit</option>
+                  <option value="Full SEO Engagement">Full SEO Engagement</option>
+                  <option value="Technical SEO Only">Technical SEO Only</option>
+                  <option value="Content SEO">Content SEO</option>
+                  <option value="Authority Building / Link Building">Authority Building / Link Building</option>
+                  <option value="Local SEO">Local SEO</option>
+                  <option value="E-Commerce SEO">E-Commerce SEO</option>
+                  <option value="SEO + AIO (SEO + AI Optimisation)">SEO + AIO (SEO + AI Optimisation)</option>
+                  <option value="SEO Audit &amp; Consultation">SEO Audit &amp; Consultation</option>
+                  <option value="Recovery From Bad SEO">Recovery From Bad SEO</option>
+                  <option value="General SEO Enquiry">General SEO Enquiry</option>
+                </select>
+              </div>
+              <p class="field-error" id="f-subject-error"></p>
+            </div>
+
+            <div class="field">
+              <label for="f-message">Project Details <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="f-message" name="message" rows="5" placeholder="Include your website URL, your goals, and any specific searches or problems you want to focus on" required aria-describedby="f-message-error"></textarea>
+              <p class="field-error" id="f-message-error"></p>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn-silver btn-submit">
+                <span class="btn-label">Submit Enquiry</span>
+                <span class="btn-spinner" aria-hidden="true"></span>
+              </button>
+              <p class="form-note">Fields marked <span class="req">*</span> are required.</p>
+            </div>
+
+            <div class="form-status" id="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden tabindex="-1">
+            <span class="success-mark" aria-hidden="true"></span>
+            <h3>Thank you. Your enquiry has been received.</h3>
+            <p>A member of the AM Marketing SEO team will be in touch with you shortly.</p>
+            <button type="button" class="btn btn-outline" id="form-reset">Send another enquiry</button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand brand--footer" href="/" aria-label="AM Marketing — home">
+            <img class="brand-mark" src="/marketing-logo.webp" width="720" height="851" alt="">
+            <span class="brand-text">
+              <span class="brand-name">AM Marketing</span>
+              <span class="brand-sub">Group</span>
+            </span>
+          </a>
+          <p>AM Marketing builds websites, runs social media, delivers SEO and AI optimisation, and connects brands with a ready pool of influencers and affiliate partners. A division of AM International Group.</p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">SEO</h3>
+          <ul>
+            <li><a href="#about">What Is SEO?</a></li>
+            <li><a href="#spam">The Spam Emails</a></li>
+            <li><a href="#good-vs-bad">Good vs Bad SEO</a></li>
+            <li><a href="#numbers">The Numbers</a></li>
+            <li><a href="#how-we-help">How We Help</a></li>
+            <li><a href="#deliverables">What We Deliver</a></li>
+            <li><a href="#contact">Free SEO Audit</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">AM Marketing</h3>
+          <ul>
+            <li><a href="/">Marketing Home</a></li>
+            <li><a href="/website-design-development">Website Design &amp; Development</a></li>
+            <li><a href="/social-media-marketing">Social Media Marketing</a></li>
+            <li><a href="/ai-optimisation">AI Optimisation (AIO)</a></li>
+            <li><a href="/seo">SEO</a></li>
+            <li><a href="/services">All Services</a></li>
+            <li><a href="/influencer-marketing">The Influence Network</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <ul class="footer-contact">
+            <li><span>Email</span><a href="mailto:info@am-internationalgroup.com">info@am-internationalgroup.com</a></li>
+            <li><span>Telephone</span><a href="tel:+447943146345">+44 7943 146345</a></li>
+            <li><span>Group</span><a href="https://am-internationalgroup.com">am-internationalgroup.com</a></li>
+            <li><span>Address</span>Hawkins Road, London UK NW10 9DF</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year">2026</span> AM International Group. All rights reserved.</p>
+        <div class="footer-legal">
+          <a href="https://am-internationalgroup.com/privacy.html">Privacy Policy</a>
+          <a href="https://am-internationalgroup.com/terms.html">Terms of Use</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
